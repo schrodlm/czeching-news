@@ -1,0 +1,100 @@
+---
+// One edition, as draft B's vydani.html: the heading and meta line, Dnes v kostce, the news
+// sections (the pipeline's HTML, through render()), the previous and next editions, and the
+// sticky table of contents beside the column.
+import { render } from 'astro:content';
+import Kostce from '../../components/Kostce.astro';
+import Page from '../../layouts/Page.astro';
+import { editions, type Edition } from '../../lib/catalog';
+import { dayBefore, fromWeekday, numericDate, shortDate, storiesCount, weekday } from '../../lib/editions';
+import { editionPath, link } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const all = await editions();
+  return all.map((edition) => ({ params: { date: edition.date }, props: { edition, all } }));
+}
+
+interface Props {
+  edition: Edition;
+  all: Edition[];
+}
+
+const { edition, all } = Astro.props;
+const { entry, data } = edition;
+const { Content } = await render(entry);
+// `all` is newest first: the next (newer) edition stands before this one, the previous after it.
+const i = all.findIndex((other) => other.date === edition.date);
+const next = all[i - 1];
+const prev = all[i + 1];
+const two = (n: number) => String(n).padStart(2, '0');
+// "zprávy z úterý 24. 11.": the news day, in the genitive.
+const newsDay = dayBefore(edition.date);
+---
+
+<Page
+  title={`Přehled zpráv – ${numericDate(edition.date)}`}
+  description={`Vydání č. ${edition.no}, zprávy ${fromWeekday(newsDay)} ${numericDate(newsDay)}: ${entry.data.description}`}
+  section="Archiv"
+  edition={{ date: edition.date, no: edition.no }}
+>
+  <header class="page-head">
+    <h1>{entry.data.title}</h1>
+    <p class="meta">
+      vydání č. {edition.no}<span class="sep">·</span>zprávy {fromWeekday(newsDay)} {shortDate(newsDay)}<span class="sep">·</span>{storiesCount(data.stories.length)}<span class="sep">·</span>{data.minutes} min čtení
+    </p>
+  </header>
+  <Kostce items={data.kostce} />
+  <Content />
+  <nav class="ed-nav" aria-label="Sousední vydání">
+    {
+      prev ? (
+        <a class="prev" href={link(editionPath(prev.date))}>
+          <small>← předchozí vydání</small>
+          <strong>{weekday(prev.date)} {numericDate(prev.date)}</strong>
+        </a>
+      ) : (
+        <span class="off prev" aria-disabled="true">
+          <small>← předchozí vydání</small>
+          <strong>toto je první vydání</strong>
+        </span>
+      )
+    }
+    {
+      next ? (
+        <a class="next" href={link(editionPath(next.date))}>
+          <small>další vydání →</small>
+          <strong>{weekday(next.date)} {numericDate(next.date)}</strong>
+        </a>
+      ) : (
+        <span class="off next" aria-disabled="true">
+          <small>další vydání →</small>
+          <strong>vyjde zítra v 6:00</strong>
+        </span>
+      )
+    }
+  </nav>
+  <a class="home" href={link('/')}>↑ Zpět na titulní stranu</a>
+  <aside slot="side" class="side" aria-label="Obsah vydání">
+    <nav class="toc">
+      <h2>Obsah vydání</h2>
+      {
+        data.sections.map((section) => (
+          <>
+            <p class="grp">{section.name}</p>
+            <ol>
+              {section.stories.map((story) => (
+                <li>
+                  <a href={`#${story.id}`}>
+                    <span>{two(story.n)}</span>
+                    <span>{story.heading}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </>
+        ))
+      }
+      <a class="up" href="#obsah">↑ Nahoru</a>
+    </nav>
+  </aside>
+</Page>

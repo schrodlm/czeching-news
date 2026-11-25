@@ -1,0 +1,46 @@
+---
+// The archive ledger: one line per edition, "25. 11. · st · what it is about · č. 4". The front
+// page's archive groups it by month; a topic page lists the stories behind the topic in it.
+import { shortDate, weekdayShort } from '../lib/editions';
+
+export interface LedgerRow {
+  href: string;
+  /** The edition's date, YYYY-MM-DD. */
+  date: string;
+  text: string;
+  no: number;
+}
+
+interface Props {
+  rows: LedgerRow[];
+  /** The column titles, shown above the rows on wider screens. */
+  head?: boolean;
+}
+
+const { rows, head = true } = Astro.props;
+---
+
+{
+  head && (
+    <div class="ledger-head" aria-hidden="true">
+      <span>datum</span>
+      <span>den</span>
+      <span>o čem vydání je</span>
+      <span>č.</span>
+    </div>
+  )
+}
+<ol class="ledger">
+  {
+    rows.map((row) => (
+      <li>
+        <a href={row.href}>
+          <span class="dt">{shortDate(row.date)}</span>
+          <span class="dy">{weekdayShort(row.date)}</span>
+          <span class="d">{row.text}</span>
+          <span class="no">č.&nbsp;{row.no}</span>
+        </a>
+      </li>
+    ))
+  }
+</ol>

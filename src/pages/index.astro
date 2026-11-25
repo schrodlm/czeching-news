@@ -1,14 +1,115 @@
 ---
-// A placeholder until the pages are built: the site answers at its base path.
+// The front page: "Co se stalo včera", the newest edition at a glance (its kostce and every story,
+// numbered, by section), then the archive of all editions by month. With no edition yet, a note.
+import Braille from '../components/Braille.astro';
+import Kostce from '../components/Kostce.astro';
+import Ledger from '../components/Ledger.astro';
+import SecHead from '../components/SecHead.astro';
+import Page from '../layouts/Page.astro';
+import { ART } from '../lib/art';
+import { editions } from '../lib/catalog';
+import { byMonth, dayBefore, fromWeekday, longDate, numericDate, plural, shortDate, storiesCount } from '../lib/editions';
+import { editionPath, link } from '../lib/site';
+
+const all = await editions();
+const today = all[0];
+const months = byMonth(all, (edition) => edition.date);
+const two = (n: number) => String(n).padStart(2, '0');
+
+// "Všech 11 zpráv vydání", "Obě zprávy vydání", "Jediná zpráva vydání".
+const allStories = (n: number) => (n === 1 ? 'Jediná zpráva vydání' : n === 2 ? 'Obě zprávy vydání' : `Všech ${n} zpráv vydání`);
 ---
 
-<html lang="cs">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>czeching_news</title>
-  </head>
-  <body>
-    <p>czeching_news: denní přehled zpráv, již brzy.</p>
-  </body>
-</html>
+<Page
+  section="Dnes"
+  description="Denní přehled zpráv psaný umělou inteligencí: co se stalo včera a archiv všech vydání."
+>
+  {
+    today ? (
+      <>
+        <header class="page-head">
+          <h1>Co se stalo včera</h1>
+          {/* "úterý 24. listopadu 2026 · vydání č. 4 ze středy 25. 11. · 31 min čtení": the news day first. */}
+          <p class="meta">
+            {longDate(dayBefore(today.date))}<span class="sep">·</span>vydání č. {today.no} {fromWeekday(today.date)}{' '}
+            {shortDate(today.date)}<span class="sep">·</span>{today.data.minutes} min čtení
+          </p>
+        </header>
+        <Kostce items={today.data.kostce} edition={today.date} />
+        <section class="section" aria-labelledby="zpravy-h">
+          <h2 id="zpravy-h" class="lbl list-head">
+            {allStories(today.data.stories.length)}
+          </h2>
+          {today.data.sections.map((section) => (
+            <>
+              <SecHead no={`§${section.no}`} name={section.name} count={storiesCount(section.stories.length)} />
+              <ol class="wire">
+                {section.stories.map((story) => (
+                  <li>
+                    <a href={`${link(editionPath(today.date))}#${story.id}`}>
+                      <span class="n">{two(story.n)}</span>
+                      <span class="t">{story.heading}</span>
+                      <span class="min">{story.minutes} min</span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </>
+          ))}
+          <a class="cta" href={link(editionPath(today.date))}>Číst celé vydání →</a>
+        </section>
+      </>
+    ) : (
+      <header class="page-head">
+        <h1>Co se stalo včera</h1>
+        <p class="meta">Zatím nevyšlo žádné vydání. První vyjde v 6:00.</p>
+      </header>
+    )
+  }
+  {
+    all.length > 0 && (
+      <section class="section" id="archiv" aria-labelledby="archiv-h">
+        <SecHead id="archiv-h" no="≡" name="Archiv" count={plural(all.length, 'vydání', 'vydání', 'vydání')} />
+        <div class="strip divider"><Braille rows={ART.wave} /></div>
+        {months.map(({ month, items }) => (
+          <>
+            <h3 class="ledger-month">{month}</h3>
+            <Ledger
+              rows={items.map((e) => ({
+                href: link(editionPath(e.date)),
+                date: e.date,
+                text: e.entry.data.description,
+                no: e.no,
+              }))}
+            />
+          </>
+        ))}
+      </section>
+    )
+  }
+  {
+    today && (
+      <aside slot="side" class="side" aria-label="O vydání">
+        <Braille rows={ART.mast} class="side-art" />
+        <div class="side-card">
+          <p>
+            <b>vydání č. {today.no}</b>
+            <br />
+            vyšlo {numericDate(today.date)}, 6:00
+            <br />
+            {storiesCount(today.data.stories.length)} · {plural(today.data.sections.length, 'rubrika', 'rubriky', 'rubrik')}
+            <br />
+            {today.data.minutes} min čtení
+          </p>
+          <p>
+            {today.data.sections.map((section, i) => (
+              <>
+                {i > 0 && <br />}§{section.no} {section.name} · {section.stories.length}
+              </>
+            ))}
+          </p>
+        </div>
+      </aside>
+    )
+  }
+</Page>

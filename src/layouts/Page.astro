@@ -1,0 +1,118 @@
+---
+// The frame of every page, as draft B (Dálnopis) draws it: the masthead's wire line (the brand,
+// the date and number of the edition the page is about), the nav, the braille signal strip, the
+// full-width AI band, then the column with an optional side panel, and the footer with its art.
+//
+// Slots: the default one is the column (.col); "side" is the panel beside it on wide screens, an
+// `<aside class="side">` the page brings, since its label and contents differ per page.
+import '../styles/fonts.css';
+import '../styles/site.css';
+import Braille from '../components/Braille.astro';
+import { ART } from '../lib/art';
+import { editions } from '../lib/catalog';
+import { numericDate, pragueTime, weekday } from '../lib/editions';
+import { DESCRIPTION, ISSUES, NAME, NAV, link, type Section } from '../lib/site';
+
+interface Props {
+  /** The page's own name; the tab reads "<title> · czeching_news", or the name alone. */
+  title?: string;
+  description?: string;
+  /** The nav item this page belongs to, shown as [>Témata]. */
+  section?: Section;
+  /** The edition the masthead names; the newest one when left out. */
+  edition?: { date: string; no: number };
+}
+
+const { title, description = DESCRIPTION, section } = Astro.props;
+const newest = (await editions())[0];
+const edition = Astro.props.edition ?? (newest && { date: newest.date, no: newest.no });
+
+const fullTitle = title ? `${title} · ${NAME}` : NAME;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+// When the site was built, in Prague's time: the footer says how fresh the page is.
+const built = pragueTime(new Date());
+---
+
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <link rel="alternate" type="application/rss+xml" title={NAME} href={link('/feed.xml')} />
+  </head>
+  <body>
+    <a class="skip" href="#obsah">Přeskočit na obsah</a>
+    <header class="mast frame">
+      <p class="mast-line">
+        <a class="brand" href={link('/')}>czeching<b>_</b>news</a>
+        {
+          edition && (
+            <>
+              <span class="sep first" aria-hidden="true">──</span>
+              <span>{weekday(edition.date)} {numericDate(edition.date)}</span>
+              <span class="sep" aria-hidden="true">──</span>
+              <span>vydání č. {edition.no}</span>
+            </>
+          )
+        }
+      </p>
+      <nav aria-label="Hlavní">
+        <ul class="nav">
+          {
+            NAV.map((item) => (
+              <li>
+                {item.name === section ? (
+                  <a href={link(item.path)} aria-current="page">[&gt;{item.name}]</a>
+                ) : (
+                  <a href={link(item.path)}>[{item.name}]</a>
+                )}
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+      <div class="strip"><Braille rows={ART.signal} /></div>
+    </header>
+    <div class="ai-band">
+      <p class="ai-note frame">
+        <span class="ai-mark">■ AI</span>
+        <span>
+          Tento přehled píše umělá inteligence. Každou zprávu potvrzují alespoň dva nezávislé zdroje, které jsou u ní
+          odkázané. <a href={link('/o-projektu/')}>Jak přehled vzniká →</a>
+        </span>
+      </p>
+    </div>
+    <main id="obsah" class="frame">
+      <div class="layout">
+        <div class="col">
+          <slot />
+        </div>
+        <slot name="side" />
+      </div>
+    </main>
+    <footer class="foot frame">
+      <div class="strip"><Braille rows={ART.signalFoot} /></div>
+      <div class="foot-body">
+        <div class="foot-map"><Braille rows={ART.map} /></div>
+        <div class="foot-text">
+          <p><a class="brand" href={link('/')}>czeching<b>_</b>news</a></p>
+          <p>
+            Denní přehled zpráv z&nbsp;Česka a ze světa. Píše ho umělá inteligence každé ráno v&nbsp;6:00; každá zpráva stojí
+            na nejméně dvou nezávislých zdrojích.
+          </p>
+          <ul class="foot-links">
+            <li><a href={link('/o-projektu/')}>Jak přehled vzniká</a></li>
+            <li><a href={link('/#archiv')}>Archiv</a></li>
+            <li><a href={link('/feed.xml')}>RSS</a></li>
+            <li><a href={ISSUES}>Nahlásit chybu</a></li>
+          </ul>
+          <p>Sestaveno {built}{newest && ` · vydání č. ${newest.no}`}</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

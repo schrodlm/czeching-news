@@ -1,0 +1,54 @@
+---
+// One topic: its note (context, then the Vývoj ledger, both the pipeline's HTML through render())
+// and below it every story of the editions that links to the topic, the newest first.
+import { render, type CollectionEntry } from 'astro:content';
+import Ledger from '../../components/Ledger.astro';
+import SecHead from '../../components/SecHead.astro';
+import Page from '../../layouts/Page.astro';
+import { editions, storiesByTopic, topics, type Appearance } from '../../lib/catalog';
+import { storiesCount } from '../../lib/editions';
+import { editionPath, link } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const stories = storiesByTopic(await editions());
+  return (await topics()).map((topic) => ({
+    params: { slug: topic.id },
+    props: { topic, stories: stories.get(topic.id) ?? [] },
+  }));
+}
+
+interface Props {
+  topic: CollectionEntry<'temata'>;
+  stories: Appearance[];
+}
+
+const { topic, stories } = Astro.props;
+const { Content } = await render(topic);
+---
+
+<Page title={topic.data.title} section="Témata" description={topic.data.description}>
+  <header class="page-head">
+    <h1>{topic.data.title}</h1>
+    <p class="meta">téma<span class="sep">·</span>{storiesCount(stories.length)}<span class="sep">·</span><a href={link('/temata/')}>všechna témata</a></p>
+  </header>
+  <p class="lede">{topic.data.description}</p>
+  <div class="topic-body">
+    <Content />
+  </div>
+  {
+    stories.length > 0 && (
+      <section class="section" aria-labelledby="zpravy-k-tematu">
+        <SecHead id="zpravy-k-tematu" no="#" name="Zprávy k tématu" count={storiesCount(stories.length)} />
+        <Ledger
+          head={false}
+          rows={stories.map(({ edition, story }) => ({
+            href: `${link(editionPath(edition.date))}#${story.id}`,
+            date: edition.date,
+            text: story.heading,
+            no: edition.no,
+          }))}
+        />
+      </section>
+    )
+  }
+</Page>

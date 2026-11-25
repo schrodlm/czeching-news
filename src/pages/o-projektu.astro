@@ -1,0 +1,68 @@
+---
+// "Jak přehled vzniká": who writes the digest and by what rules, so a reader can judge how far to
+// trust it. The AI band on every page links here.
+import Page from '../layouts/Page.astro';
+import { ISSUES, link } from '../lib/site';
+---
+
+<Page
+  title="Jak přehled vzniká"
+  section="O projektu"
+  description="Kdo píše czeching_news, podle jakých pravidel a jak nahlásit chybu."
+>
+  <header class="page-head">
+    <h1>Jak přehled vzniká</h1>
+    <p class="meta">o projektu<span class="sep">·</span>pravidla, podle kterých se píše každé vydání</p>
+  </header>
+  <div class="prose">
+    <p class="lede">
+      czeching_news je denní přehled zpráv z&nbsp;Česka a ze světa. Píše ho umělá inteligence; člověk určil pravidla, ne
+      jednotlivé zprávy.
+    </p>
+
+    <h2 id="kdo-ho-pise">Kdo ho píše</h2>
+    <p>
+      Každé ráno v&nbsp;6:00 projde jazykový model zprávy z&nbsp;předchozího dne, vybere z&nbsp;nich ty podstatné a sepíše je do
+      jednoho vydání. Vydání nese datum dne, kdy vyšlo; jeho zprávy jsou ze dne předchozího. Nikdo je před zveřejněním
+      nečte ani neupravuje. Proto je u&nbsp;každé zprávy vidět, z&nbsp;čeho vznikla.
+    </p>
+
+    <h2 id="zdroje">Alespoň dva nezávislé zdroje</h2>
+    <p>
+      Do přehledu se dostane jen zpráva, kterou potvrzují nejméně dva na sobě nezávislé zdroje: dvě redakce, které
+      o&nbsp;věci psaly každá sama, ne jedna, která přebírá druhou. Zdroje jsou odkázané pod každou zprávou
+      v&nbsp;řádku <em>Zdroje</em>, takže si každé tvrzení můžete ověřit u&nbsp;původu.
+    </p>
+
+    <h2 id="skeptik">Jedno kolo skeptika</h2>
+    <p>
+      Než vydání vyjde, přečte ho ještě jednou model v&nbsp;roli skeptika. Hledá tvrzení, která zdroje nepodkládají, čísla
+      vytržená ze souvislostí, hodnotící slova vydávaná za fakta a zprávy, které stojí jen na jednom zdroji. Co neobstojí,
+      se opraví nebo vypustí.
+    </p>
+
+    <h2 id="protiargumenty">Protiargumenty</h2>
+    <p>
+      U&nbsp;sporných zpráv je panel <em>Protiargumenty – Jak to vidí ti, kdo nesouhlasí</em>. Shrnuje nejsilnější námitky
+      lidí a institucí, kteří věc vidí jinak, každou s&nbsp;odkazem na místo, kde zazněla. Nejde o&nbsp;vyvažování za každou
+      cenu, ale o&nbsp;to, abyste viděli i&nbsp;argumenty, které se do vaší obvyklé bubliny zpráv nedostanou.
+    </p>
+
+    <h2 id="jak-cist">Jak vydání číst</h2>
+    <ul>
+      <li><strong>Dnes v&nbsp;kostce</strong>: nejdůležitější zprávy dne, každá na jeden řádek.</li>
+      <li>Rubriky <strong>Svět</strong>, <strong>Česko</strong>, <strong>Umělá inteligence</strong> a <strong>Informatika</strong>, zprávy v&nbsp;nich očíslované.</li>
+      <li>Každá zpráva začíná větou <em>Ve zkratce</em> a vysvětluje, <em>proč na tom záleží</em> a případně <em>co bude dál</em>.</li>
+      <li><a href={link('/temata/')}>Témata</a> spojují zprávy jednoho příběhu napříč vydáními.</li>
+      <li>Nová vydání můžete sledovat přes <a href={link('/feed.xml')}>RSS</a>.</li>
+    </ul>
+
+    <h2 id="chyby">Našli jste chybu?</h2>
+    <p>
+      Umělá inteligence se plete, a to i&nbsp;s&nbsp;přesvědčivým výrazem. Pokud najdete chybu, nepřesnost nebo zprávu, která
+      nemá oporu ve svých zdrojích, napište nám prosím na <a href={ISSUES}>GitHub Issues</a>: uveďte datum vydání, číslo
+      zprávy a co je špatně, ideálně i&nbsp;s&nbsp;odkazem na zdroj. Opravy se promítnou do vydání a pravidel, podle kterých
+      přehled vzniká.
+    </p>
+  </div>
+</Page>

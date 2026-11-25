@@ -1,0 +1,32 @@
+---
+// "Dnes v kostce": the edition's summary lines, each pointing to its story. On the edition page
+// the links stay on the page; the front page gives `edition` and they lead into the edition.
+import type { KostceItem } from '../lib/edition-model';
+import { editionPath, link } from '../lib/site';
+
+interface Props {
+  items: KostceItem[];
+  /** The edition's date, when the list is shown outside the edition (the front page). */
+  edition?: string;
+}
+
+const { items, edition } = Astro.props;
+const href = (id: string) => (edition ? `${link(editionPath(edition))}#${id}` : `#${id}`);
+---
+
+{
+  items.length > 0 && (
+    <section class="kostce" aria-labelledby="dnes-v-kostce">
+      {/* The id is the one headingIds() gives "Dnes v kostce", so [[#Dnes v kostce]] lands here. */}
+      <h2 id="dnes-v-kostce">Dnes v kostce</h2>
+      <ol>
+        {items.map((item) => (
+          <li>
+            <a class="ref" href={href(item.id)}>→ {String(item.n).padStart(2, '0')}</a>
+            <span set:html={item.html} />
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}

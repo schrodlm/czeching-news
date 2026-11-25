@@ -1,0 +1,12 @@
+---
+// One braille drawing from src/lib/art.ts: its rows of braille characters, set in Garden Braille
+// by `.braille` in site.css. A drawing, not text: hidden from screen readers, and not selectable.
+interface Props {
+  rows: readonly string[];
+  class?: string;
+}
+
+const { rows, class: className } = Astro.props;
+---
+
+<div class:list={['braille', className]} aria-hidden="true">{rows.join('\n')}</div>

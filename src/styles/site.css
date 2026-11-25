@@ -1,0 +1,249 @@
+/* The look of draft B, "Dálnopis" (teleprinter): ported from the approved draft's stylesheet
+   (scratchpad tools-b/build.py) with only the placeholder media boxes replaced by real images and
+   videos, plus scroll margins for wikilink targets. docs/html.md lists the markup these rules
+   expect; keep the two in step. Fonts are in fonts.css. */
+:root {
+  --sand: #f1ecdf; --sand-deep: #e5ddca; --paper: #f7f2e4; --rule: #d8cfba; --sage: #e3e8d6;
+  --ink: #1f2b23; --muted: #535f52; --canopy: #2b7349; --river: #1d5a8f; --river-deep: #15466f;
+  --earth: #7a5c42; --bark: #5c4636; --mango-deep: #6e4e00; --hibiscus-deep: #9e3b29; --lagoon-deep: #235f82;
+  --fern: #3f8a52; --moss: #5e8e4a; --mango: #a87400; --hibiscus: #c24e39;
+  --orchid: #8a4f98; --lagoon: #2a7099; --pebble: #8c7c66; --wing: #9db4bf;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --serif: 'Literata', Georgia, serif;
+  --frame: 1040px; --col: 760px; --gutter: 24px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
+body { margin: 0; background: var(--sand); color: var(--ink); font: 400 17px/1.65 var(--serif); }
+a { color: var(--river); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--river-deep); text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--river); outline-offset: 2px; border-radius: 2px; }
+h1, h2, h3, h4 { font-family: var(--mono); font-weight: 600; line-height: 1.3; margin: 0; }
+p { margin: 0 0 .9em; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 8px; background: var(--paper); padding: 8px 12px; z-index: 9; }
+
+.braille { font-family: 'Garden Braille'; font-size: 16px; line-height: 1; letter-spacing: 0; white-space: pre; user-select: none; -webkit-user-select: none; }
+.strip { overflow: hidden; max-width: 100%; }
+
+.frame { max-width: calc(var(--frame) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+
+/* masthead: one wire line */
+.mast { padding-top: 22px; }
+.mast-line { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .7em; row-gap: 2px;
+  font: 400 14px/1.5 var(--mono); color: var(--muted); margin: 0; }
+.brand { font: 600 22px/1.2 var(--mono); color: var(--ink); text-decoration: none; letter-spacing: -.01em; }
+.brand:hover { color: var(--canopy); }
+.brand b { color: var(--canopy); font-weight: 600; }
+.sep { color: var(--pebble); letter-spacing: -.08em; }
+.nav { display: flex; flex-wrap: wrap; gap: 0 14px; margin: 8px 0 0; padding: 0; list-style: none; font: 400 15px/1 var(--mono); }
+.nav a { display: inline-block; padding: 12px 0; color: var(--ink); text-decoration: none; }
+.nav a:hover { color: var(--river); }
+.nav a[aria-current] { color: var(--canopy); font-weight: 600; }
+.mast .strip { color: var(--wing); margin: 6px 0 0; }
+
+/* AI disclaimer: a full-width sage band under the masthead, the same on every page */
+.ai-band { margin: 14px 0 0; padding-block: 11px; background: var(--sage); border-block: 1px solid var(--rule); }
+.ai-note { display: flex; gap: 12px; align-items: baseline; margin: 0 auto;
+  font: 400 14px/1.6 var(--mono); color: var(--ink); }
+.ai-mark { flex: none; font-weight: 600; color: var(--canopy); white-space: nowrap; }
+.ai-note a { white-space: nowrap; }
+
+/* layout */
+.layout { display: block; padding: 34px 0 48px; }
+.col { max-width: var(--col); min-width: 0; }
+.side { display: none; }
+@media (min-width: 1100px) {
+  .layout { display: grid; grid-template-columns: var(--col) 1fr; column-gap: var(--gutter); }
+  .side { display: block; }
+}
+
+/* small mono labels */
+.lbl { display: inline-block; font: 600 12px/1.4 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--earth); }
+.meta { font: 400 14px/1.6 var(--mono); color: var(--muted); margin: 6px 0 0; }
+.meta .sep { margin: 0 .35em; }
+
+h1 { font-size: 30px; letter-spacing: -.015em; }
+.page-head h1 { margin-top: 0; }
+
+/* section heading: label then a rule running to the edge */
+.sec-head { display: flex; align-items: center; gap: 12px; margin: 0 0 4px; }
+.sec-head h2 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.sec-head h2 .no { color: var(--canopy); margin-right: .4em; }
+.sec-head::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.sec-head .count { order: 3; font: 400 13px/1 var(--mono); color: var(--muted); white-space: nowrap; }
+.divider { color: var(--fern); opacity: .45; margin: 0 0 18px; }
+
+/* Dnes v kostce */
+.kostce { margin: 30px 0 0; padding: 18px 20px 8px; background: var(--paper); border: 1px solid var(--rule); }
+.kostce h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--earth); margin-bottom: 8px; }
+.kostce ol { list-style: none; margin: 0; padding: 0; }
+.kostce li { display: grid; grid-template-columns: 2.6em 1fr; gap: 0 8px; padding: 4px 0 8px; }
+.kostce .ref { font: 600 14px/1.85 var(--mono); color: var(--canopy); text-decoration: none; padding-top: 1px; }
+
+/* numbered wire entries (front page list) */
+.wire { list-style: none; margin: 0 0 28px; padding: 0; }
+.wire li { border-bottom: 1px dashed var(--rule); }
+.wire a { display: grid; grid-template-columns: 2.4em 1fr auto; gap: 0 12px; align-items: baseline;
+  padding: 11px 0; color: var(--ink); text-decoration: none; }
+.wire a:hover .t { color: var(--river); text-decoration: underline; text-underline-offset: 3px; }
+.wire .n { font: 600 15px/1 var(--mono); color: var(--canopy); }
+.wire .t { font: 500 18px/1.4 var(--serif); }
+.wire .min { font: 400 13px/1 var(--mono); color: var(--muted); white-space: nowrap; }
+.cta { font: 600 15px/1 var(--mono); display: inline-block; padding: 12px 0; }
+
+/* archive ledger */
+.ledger-month { font: 600 13px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--earth);
+  margin: 28px 0 6px; display: flex; gap: 12px; align-items: center; }
+.ledger-month::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.ledger { list-style: none; margin: 0; padding: 0; }
+.ledger a { display: grid; grid-template-columns: 4.6em 2em 1fr auto; gap: 2px 14px; align-items: baseline;
+  padding: 9px 8px; margin: 0 -8px; color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.ledger a:hover { background: var(--paper); }
+.ledger a:hover .d { color: var(--river); text-decoration: underline; text-underline-offset: 3px; }
+.ledger .dt { font: 600 14px/1.5 var(--mono); color: var(--ink); }
+.ledger .dy { font: 400 14px/1.5 var(--mono); color: var(--muted); }
+.ledger .d { font-size: 16px; line-height: 1.5; }
+.ledger .no { font: 400 13px/1.5 var(--mono); color: var(--pebble); }
+.ledger-head { display: grid; grid-template-columns: 4.6em 2em 1fr auto; gap: 0 14px; padding: 0 0 4px;
+  font: 400 12px/1 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+
+/* stories */
+.section { margin: 48px 0 0; }
+.story { padding: 26px 0 30px; border-bottom: 1px dashed var(--rule); overflow-wrap: break-word; }
+.story:last-child { border-bottom: 0; }
+.story-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 8px; font: 400 13px/1.4 var(--mono); color: var(--muted); }
+.story-meta .n { font: 600 26px/1 var(--mono); color: var(--canopy); letter-spacing: -.02em; }
+.story-meta .tag { color: var(--earth); text-transform: uppercase; letter-spacing: .07em; }
+/* A wikilink lands on the heading; the margin keeps the story's number above it in view. */
+.story h3 { scroll-margin-top: 56px; font-size: 22px; line-height: 1.35; letter-spacing: -.01em; margin: 0 0 14px; }
+.tldr { padding: 0 0 0 14px; border-left: 2px solid var(--canopy); font-style: italic; color: var(--ink); margin: 0 0 18px; }
+.tldr .lbl { font-style: normal; display: block; color: var(--canopy); }
+.story h4.lbl { display: block; margin: 20px 0 4px; }
+.story h4.lbl::before { content: "── "; color: var(--pebble); letter-spacing: -.08em; }
+
+/* Protiargumenty: other side of the wire */
+.counter { margin: 22px 0 0; padding: 14px 18px 6px; background: var(--sage); border-left: 3px solid var(--lagoon); }
+.counter h4 { font: 600 12px/1.4 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--lagoon-deep); margin: 0; }
+.counter .why { font: 400 13px/1.5 var(--mono); color: var(--muted); margin: 2px 0 10px; }
+.counter ul { list-style: none; margin: 0; padding: 0; }
+.counter li { position: relative; padding: 0 0 10px 22px; font-size: 16px; line-height: 1.6; }
+.counter li::before { content: "⇄"; position: absolute; left: 0; top: 0; font-family: var(--mono); color: var(--lagoon-deep); }
+.counter .who { font-weight: 600; }
+.counter .role { color: var(--muted); }
+
+.story-foot { margin: 20px 0 0; font: 400 14px/1.6 var(--mono); }
+.story-foot > div { display: grid; grid-template-columns: 6.5em 1fr; gap: 0 10px; padding: 6px 0; border-top: 1px dotted var(--rule); }
+.story-foot .lbl { padding-top: 6px; }
+.story-foot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 14px; }
+.story-foot li a { display: inline-block; padding: 5px 0; }
+.story-foot .topic { color: var(--canopy); }
+/* Topics read as tags, as in the draft: the name stays as written, the # is drawn. */
+.story-foot .topic::before { content: "#"; }
+.story-foot .earlier a { color: var(--river); }
+
+figure { margin: 18px 0 20px; }
+figure img { display: block; width: 100%; height: auto; background: var(--sand-deep); border: 1px solid var(--rule); }
+/* A video keeps 16:9 at every width; the iframe fills the box. */
+.video-box { position: relative; aspect-ratio: 16 / 9; background: var(--sand-deep); border: 1px solid var(--rule); }
+.video-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+figcaption { font: 400 13px/1.5 var(--mono); color: var(--muted); margin-top: 6px; }
+figcaption .credit { color: var(--bark); }
+
+/* table of contents beside the column */
+.toc { position: sticky; top: 24px; font: 400 13px/1.45 var(--mono); padding-left: 18px; border-left: 1px solid var(--rule); }
+.toc h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--earth); margin: 0 0 8px; }
+.toc .grp { color: var(--muted); text-transform: uppercase; letter-spacing: .07em; font-size: 11px; margin: 12px 0 2px; }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc a { display: grid; grid-template-columns: 2em 1fr; padding: 4px 0; color: var(--ink); text-decoration: none; }
+.toc a:hover { color: var(--river); }
+.toc a span:first-child { color: var(--canopy); font-weight: 600; }
+.toc .up { display: inline-block; margin-top: 12px; padding: 6px 0; color: var(--river); }
+.side-art { color: var(--wing); margin: 8px 0 18px; }
+.side-card { font: 400 13px/1.7 var(--mono); color: var(--muted); padding-left: 18px; border-left: 1px solid var(--rule); }
+.side-card b { color: var(--ink); font-weight: 600; }
+
+/* previous / next */
+.ed-nav { margin: 40px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: var(--mono); }
+.ed-nav a, .ed-nav .off { display: block; padding: 12px 14px; border: 1px solid var(--rule); background: var(--paper); text-decoration: none; }
+.ed-nav .next { text-align: right; }
+.ed-nav small { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; }
+.ed-nav strong { font-size: 15px; font-weight: 600; }
+.ed-nav .off { color: var(--muted); background: transparent; border-style: dashed; }
+.home { display: inline-block; margin: 14px 0 0; padding: 10px 0; font: 600 15px/1 var(--mono); }
+
+/* footer */
+/* padding-block only: the sides keep .frame's gutter, so the footer lines up with the column. */
+.foot { border-top: 1px solid var(--rule); padding-block: 16px 40px; margin-top: 24px; }
+.foot .strip { color: var(--pebble); opacity: .5; }
+.foot-body { display: flex; gap: 32px; align-items: flex-start; margin-top: 22px; }
+.foot-map { color: var(--pebble); opacity: .6; flex: none; }
+.foot-text { font: 400 13px/1.7 var(--mono); color: var(--muted); max-width: 520px; }
+.foot-text p { margin: 0 0 8px; }
+.foot-text .brand { font-size: 16px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 0 16px; list-style: none; margin: 0; padding: 0; }
+.foot-links a { display: inline-block; padding: 8px 0; }
+
+@media (max-width: 640px) {
+  .frame { padding: 0 16px; }
+  body { font-size: 17px; }
+  .mast { padding-top: 16px; }
+  .brand { flex-basis: 100%; }
+  .mast-line .sep.first { display: none; }
+  .mast-line { font-size: 13px; }
+  .nav { gap: 0 10px; font-size: 14px; }
+  .mast .strip { font-size: 12px; }
+  h1 { font-size: 24px; }
+  .story h3 { font-size: 20px; }
+  .ai-note { flex-direction: column; gap: 2px; font-size: 13.5px; }
+  .ai-note a { display: inline-block; padding: 6px 0 0; }
+  .kostce { padding: 14px 14px 6px; }
+  .wire a { grid-template-columns: 2.2em 1fr; }
+  .wire .min { grid-column: 2; padding-top: 4px; }
+  .wire .t { font-size: 17px; }
+  .ledger-head { display: none; }
+  .ledger a { grid-template-columns: auto auto 1fr; padding: 10px 8px; }
+  .ledger .no { text-align: right; }
+  .ledger .d { grid-column: 1 / -1; }
+  .story-foot > div { grid-template-columns: 1fr; }
+  .story-foot .lbl { padding-top: 4px; }
+  .counter { padding: 12px 14px 4px; margin-left: -4px; margin-right: -4px; }
+  .ed-nav { grid-template-columns: 1fr; }
+  .ed-nav .next { text-align: left; }
+  .foot-body { flex-direction: column; gap: 16px; }
+  .foot-map { font-size: 10px; }
+  .divider { font-size: 12px; }
+}
+
+/* ---- added with the pages, beyond the draft ---- */
+/* "Všech 11 zpráv vydání" over the front page's lists (an inline style in the draft). */
+.lbl.list-head { margin-bottom: 14px; }
+
+/* The topic list: the name, its story count, the description under them. */
+.topics { list-style: none; margin: 30px 0 0; padding: 0; border-top: 1px solid var(--rule); }
+.topics a { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: baseline;
+  padding: 14px 8px; margin: 0 -8px; color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.topics a:hover { background: var(--paper); }
+.topics a:hover .t { color: var(--river); text-decoration: underline; text-underline-offset: 3px; }
+.topics .t { font: 600 18px/1.4 var(--mono); }
+.topics .t::before { content: "#"; color: var(--canopy); }
+.topics .c { font: 400 13px/1.4 var(--mono); color: var(--muted); white-space: nowrap; }
+.topics .d { grid-column: 1 / -1; font-size: 16px; line-height: 1.5; color: var(--muted); }
+
+/* A topic's note and the about page: plain reading text in the column. */
+.lede { margin: 18px 0 0; font-size: 19px; line-height: 1.55; font-style: italic; }
+.prose { margin-top: 26px; overflow-wrap: break-word; }
+.topic-body { margin-top: 26px; overflow-wrap: break-word; }
+.topic-body > h2, .prose h2 { display: flex; align-items: center; gap: 12px; margin: 36px 0 10px;
+  font-size: 15px; letter-spacing: .08em; text-transform: uppercase; }
+.topic-body > h2::after, .prose h2::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.prose ul { padding-left: 1.2em; }
+.prose li { margin-bottom: .4em; }
+/* The ledger's column titles: the grid's em widths are taken at the rows' 17px, so the titles
+   (12px) line up over the columns instead of crowding to the left as in the draft. */
+.ledger-head { font-size: 17px; padding-inline: 0; }
+.ledger-head span { font-size: 12px; }
+
+/* The draft's contents list used short titles; real headings are full sentences, so eleven of
+   them can be taller than a laptop screen. The sticky list then scrolls on its own. */
+.toc { max-height: calc(100vh - 48px); overflow-y: auto; }
