@@ -1,0 +1,7 @@
+/node_modules
+/dist
+/.astro
+/test-results
+# Obsidian keeps its own settings beside the vault; they are the editor's, not the site's.
+/content/.obsidian/
+/content/.trash/
