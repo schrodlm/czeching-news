@@ -3,18 +3,15 @@
 // take, fails the build and names the file and the field. docs/content.md is the contract these
 // schemas enforce; keep the two in step.
 import { existsSync, readdirSync } from 'node:fs';
-import { basename, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { basename } from 'node:path';
 import { defineCollection } from 'astro:content';
 import type { Loader } from 'astro/loaders';
 import { glob } from 'astro/loaders';
+import { contentRoot } from './lib/content-root';
 import { day, isDay, lang, line, strict, tags, text } from './lib/front-matter';
 import { topicSlug } from './lib/slug';
 
-// The vault lives in content/. Tests and `npm run build:fixtures` point CONTENT_DIR at the invented
-// sample content in tests/fixtures/content/ instead. A relative path is taken from the project's
-// root, wherever the build is run from.
-export const contentRoot = resolve(fileURLToPath(new URL('..', import.meta.url)), process.env.CONTENT_DIR ?? 'content');
+export { contentRoot };
 
 /** A note's name: its file name without `.md`, which is what an Obsidian wikilink names. */
 const noteName = (file: string) => basename(file).replace(/\.md$/, '');
@@ -33,6 +30,13 @@ function checked(loader: Loader, check: (pages: Loaded[]) => string[]): Loader {
   return {
     name: loader.name,
     load: async (context) => {
+      // Start from an empty store on every build. Astro keeps each entry's rendered HTML between
+      // builds and renders again only the files that changed, but a note's HTML also depends on
+      // the other notes: a wikilink to a topic that was missing renders as plain text until that
+      // topic exists, and a link to a heading takes its id from the note it points to. Rendering
+      // everything again costs little at this size. (The dev server still re-renders only the
+      // file that changed; restart it after adding or renaming a note.)
+      context.store.clear();
       await loader.load(context);
       const loaded = context.store.values().map(({ id, filePath, data }) => ({ id, file: filePath ?? id, data }));
       const problems = check(loaded);
