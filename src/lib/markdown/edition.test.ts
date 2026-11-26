@@ -94,9 +94,9 @@ describe('an edition', () => {
         '<li><a href="https://www.reuters.com/" rel="noopener">Reuters</a></li>\n' +
         '</ul></div>\n' +
         '<div><span class="lbl">Souvisí</span><ul>\n' +
-        '<li><a class="topic" href="/czeching_news/temata/ceska-energetika/">Česká energetika</a></li>\n' +
-        '<li class="earlier"><a href="/czeching_news/vydani/2026-11-24/#starší-zpráva">↳ 24. 11.: Dříve</a></li>\n' +
-        '<li class="earlier"><a href="/czeching_news/vydani/2026-11-24/">↳ 24. 11.: vydání č. 1</a></li>\n' +
+        '<li><a class="topic" href="/czeching-news/temata/ceska-energetika/">Česká energetika</a></li>\n' +
+        '<li class="earlier"><a href="/czeching-news/vydani/2026-11-24/#starší-zpráva">↳ 24. 11.: Dříve</a></li>\n' +
+        '<li class="earlier"><a href="/czeching-news/vydani/2026-11-24/">↳ 24. 11.: vydání č. 1</a></li>\n' +
         '<li>Klimatická politika</li>\n' +
         '</ul></div>\n' +
         '</footer>\n' +

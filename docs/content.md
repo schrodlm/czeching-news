@@ -152,11 +152,11 @@ in Obsidian; the site shows `Heading`). Targets:
 
 | target | goes to |
 | --- | --- |
-| `[[YYYY-MM-DD]]` | `/czeching_news/vydani/YYYY-MM-DD/` |
-| `[[YYYY-MM-DD#Heading]]` | `/czeching_news/vydani/YYYY-MM-DD/#<id of that heading>` |
+| `[[YYYY-MM-DD]]` | `/czeching-news/vydani/YYYY-MM-DD/` |
+| `[[YYYY-MM-DD#Heading]]` | `/czeching-news/vydani/YYYY-MM-DD/#<id of that heading>` |
 | `[[#Heading]]` | `#<id of that heading>` on the same page |
-| `[[Topic name]]` | `/czeching_news/temata/<topic slug>/` |
-| `[[Topic name#Heading]]` | `/czeching_news/temata/<topic slug>/#<id>` |
+| `[[Topic name]]` | `/czeching-news/temata/<topic slug>/` |
+| `[[Topic name#Heading]]` | `/czeching-news/temata/<topic slug>/#<id>` |
 
 - A target is a note when a file of that name exists in `vydani/` or `temata/` (an edition's name
   is its date). Obsidian matches names ignoring case; so does the site.
@@ -170,5 +170,5 @@ in Obsidian; the site shows `Heading`). Targets:
 - A link to a note that does not exist renders as its **plain text** (the alias, or the target)
   with no link, and the build prints a warning naming the file and the target.
 - Embeds (`![[…]]`) are not supported; the pipeline warns and drops them.
-- The site's base path, `/czeching_news/`, comes from `import.meta.env.BASE_URL`, never written
+- The site's base path, `/czeching-news/`, comes from `import.meta.env.BASE_URL`, never written
   into the content.

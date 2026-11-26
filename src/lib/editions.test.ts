@@ -61,8 +61,8 @@ describe('dates in Czech', () => {
 
 describe('withBase', () => {
   it('puts the base in front of site addresses only', () => {
-    expect(withBase('/', '/czeching_news/')).toBe('/czeching_news/');
-    expect(withBase('/vydani/2026-11-25/', '/czeching_news/')).toBe('/czeching_news/vydani/2026-11-25/');
-    expect(withBase('https://example.com/', '/czeching_news/')).toBe('https://example.com/');
+    expect(withBase('/', '/czeching-news/')).toBe('/czeching-news/');
+    expect(withBase('/vydani/2026-11-25/', '/czeching-news/')).toBe('/czeching-news/vydani/2026-11-25/');
+    expect(withBase('https://example.com/', '/czeching-news/')).toBe('https://example.com/');
   });
 });

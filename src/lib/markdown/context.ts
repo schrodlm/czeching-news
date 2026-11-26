@@ -9,7 +9,7 @@ import { readVault, type Vault } from './vault';
 // data bag, which Sätteri shares between all plugins and across the mdast → hast boundary.
 
 export interface PipelineOptions {
-  /** The site's base path, `/czeching_news/`: astro.config's `base`, or `import.meta.env.BASE_URL`. */
+  /** The site's base path, `/czeching-news/`: astro.config's `base`, or `import.meta.env.BASE_URL`. */
   base: string;
   /** The vault's folder (src/lib/content-root.ts), read on every render. */
   contentDir?: string;

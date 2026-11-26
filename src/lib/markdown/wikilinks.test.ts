@@ -74,8 +74,8 @@ describe('wikilinks in a page', () => {
   test('become links with the base path and the class wikilink', async () => {
     const { html, warnings } = await inline('Viz [[Česká energetika|energetiku]] a [[2026-11-22#Dolor sit amet – ČEZ odstaví dva bloky.]].');
     expect(html).toBe(
-      '<p>Viz <a href="/czeching_news/temata/ceska-energetika/" class="wikilink">energetiku</a> a ' +
-        '<a href="/czeching_news/vydani/2026-11-22/#dolor-sit-amet--čez-odstaví-dva-bloky" class="wikilink">Dolor sit amet – ČEZ odstaví dva bloky.</a>.</p>\n',
+      '<p>Viz <a href="/czeching-news/temata/ceska-energetika/" class="wikilink">energetiku</a> a ' +
+        '<a href="/czeching-news/vydani/2026-11-22/#dolor-sit-amet--čez-odstaví-dva-bloky" class="wikilink">Dolor sit amet – ČEZ odstaví dva bloky.</a>.</p>\n',
     );
     expect(warnings).toEqual([]);
   });

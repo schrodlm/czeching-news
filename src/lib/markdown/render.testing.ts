@@ -6,7 +6,7 @@ import type { EditionData } from './edition';
 import { newsMarkdown } from './index';
 import type { Vault } from './vault';
 
-export const BASE = '/czeching_news/';
+export const BASE = '/czeching-news/';
 
 export interface Rendered {
   html: string;

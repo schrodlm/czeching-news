@@ -3,10 +3,10 @@ import { defineConfig } from 'astro/config';
 import { contentRoot } from './src/lib/content-root.ts';
 import { newsMarkdown } from './src/lib/markdown/index.ts';
 
-// Served by GitHub Pages as a project site, below /czeching_news/. Pages build their links from
+// Served by GitHub Pages as a project site, below /czeching-news/. Pages build their links from
 // import.meta.env.BASE_URL; links written in the content get the base from the markdown pipeline
 // (see docs/content.md).
-const base = '/czeching_news/';
+const base = '/czeching-news/';
 
 export default defineConfig({
   site: 'https://schrodlm.github.io',

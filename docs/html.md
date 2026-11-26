@@ -6,7 +6,7 @@ parallel. The markup and class names are draft B's (`vydani.html`), and `src/sty
 ported from the draft, styles exactly this markup. The content it starts from is in
 [content.md](content.md); the data that goes with the HTML is typed in `src/lib/edition-model.ts`.
 
-Throughout: text is HTML-escaped; `BASE` is `import.meta.env.BASE_URL` (`/czeching_news/`);
+Throughout: text is HTML-escaped; `BASE` is `import.meta.env.BASE_URL` (`/czeching-news/`);
 ids come from one `headingIds()` (src/lib/slug.ts) per page, fed every heading in document order,
 `## Dnes v kostce` included, so the ids match what a wikilink computes. Inline markdown (emphasis,
 links, wikilinks) renders as usual inside every part below.

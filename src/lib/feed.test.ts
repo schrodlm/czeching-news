@@ -5,12 +5,12 @@ describe('rss', () => {
   const xml = rss({
     title: 'czeching_news',
     description: 'Denní přehled',
-    link: 'https://schrodlm.github.io/czeching_news/',
-    self: 'https://schrodlm.github.io/czeching_news/feed.xml',
+    link: 'https://schrodlm.github.io/czeching-news/',
+    self: 'https://schrodlm.github.io/czeching-news/feed.xml',
     items: [
       {
         title: 'Přehled zpráv – středa 25. listopadu 2026',
-        link: 'https://schrodlm.github.io/czeching_news/vydani/2026-11-25/',
+        link: 'https://schrodlm.github.io/czeching-news/vydani/2026-11-25/',
         description: 'Rozpočet & <reaktory>',
         date: new Date('2026-11-25T05:00:00Z'),
         tags: ['vydání'],
