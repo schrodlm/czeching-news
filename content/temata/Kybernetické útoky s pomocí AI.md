@@ -1,0 +1,16 @@
+---
+title: "Kybernetické útoky s pomocí AI"
+lang: cs
+description: "Jak útočníci, včetně státních hackerských skupin, nasazují AI agenty a jazykové modely k průnikům do počítačových systémů."
+tags: [prehled-tema]
+---
+
+Nástroje postavené na velkých jazykových modelech (LLM) dnes dokážou samy plánovat a provádět kroky, které dřív dělal člověk: průzkum sítě, zkoušení hesel nebo využívání chyb ve webových aplikacích. Podobné nástroje vznikají legálně pro penetrační testy, tedy řízené útoky, jimiž firmy hledají slabiny ve vlastních systémech. Stejný software ale mohou použít i skuteční útočníci.
+
+Nejvýraznějším příkladem je ARTEX, platforma zveřejněná v roce 2026 na GitHubu, v níž několik AI agentů vede útok od průzkumu až po sepsání zprávy téměř bez zásahu člověka. Microsoft ji spojil se státními skupinami z Číny a Severní Koreje.
+
+Odborníci se přou, jak velkou změnu to znamená. Část z nich upozorňuje, že agenti nepřinášejí nové techniky, jen kombinují známé postupy mnohem rychleji, a že plně autonomní útoky bez člověka zatím prokázané nejsou. Pro obránce to znamená hlídat hlavně neobvykle rychlé a hromadné pokusy o průnik.
+
+## Vývoj
+
+- 2026-11-26 · [[2026-11-26#Microsoft jmenoval čínské a severokorejské skupiny, které útočí nástrojem s AI agenty ARTEX|Microsoft popsal útoky nástrojem ARTEX]]
