@@ -29,7 +29,7 @@ p { margin: 0 0 .9em; }
 .frame { max-width: calc(var(--frame) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 
 /* masthead: one wire line */
-.mast { padding-top: 22px; }
+.mast { padding-top: 22px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
 .mast-line { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .7em; row-gap: 2px;
   font: 400 14px/1.5 var(--mono); color: var(--muted); margin: 0; }
 .away { margin: 0 0 6px; font: 400 13px/1.5 var(--mono); }
@@ -45,7 +45,6 @@ p { margin: 0 0 .9em; }
 .nav a { display: inline-block; padding: 12px 0; color: var(--ink); text-decoration: none; }
 .nav a:hover { color: var(--river); }
 .nav a[aria-current] { color: var(--canopy); font-weight: 600; }
-.mast .strip { color: var(--wing); margin: 6px 0 0; }
 
 /* layout */
 .layout { display: block; padding: 34px 0 48px; }
@@ -172,9 +171,8 @@ figcaption .credit { color: var(--bark); }
 
 /* footer */
 /* padding-block only: the sides keep .frame's gutter, so the footer lines up with the column. */
-.foot { border-top: 1px solid var(--rule); padding-block: 16px 40px; margin-top: 24px; }
-.foot .strip { color: var(--pebble); opacity: .5; }
-.foot-body { display: flex; gap: 32px; align-items: flex-start; margin-top: 22px; }
+.foot { border-top: 1px solid var(--rule); padding-block: 32px 40px; margin-top: 24px; }
+.foot-body { display: flex; gap: 32px; align-items: flex-start; }
 .foot-map { color: var(--pebble); opacity: .6; flex: none; }
 .foot-text { font: 400 13px/1.7 var(--mono); color: var(--muted); max-width: 520px; }
 .foot-text p { margin: 0 0 8px; }
@@ -190,7 +188,6 @@ figcaption .credit { color: var(--bark); }
   .mast-line .sep.first { display: none; }
   .mast-line { font-size: 13px; }
   .nav { gap: 0 10px; font-size: 14px; }
-  .mast .strip { font-size: 12px; }
   h1 { font-size: 24px; }
   .story h3 { font-size: 20px; }
   .kostce { padding: 14px 14px 6px; }
