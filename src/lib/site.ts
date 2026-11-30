@@ -5,6 +5,8 @@ export const NAME = 'czeching_news';
 export const DESCRIPTION = 'Denní přehled zpráv z Česka a ze světa, psaný umělou inteligencí.';
 /** Where readers report a mistake; the about page and the footer point here. */
 export const ISSUES = 'https://github.com/schrodlm/czeching-news/issues';
+/** My personal site, which this project hangs off; an outside address, so link() leaves it alone. */
+export const HOME = 'https://schrodlm.github.io/';
 
 /** `/vydani/2026-11-25/` → `/czeching-news/vydani/2026-11-25/`. Other sites' addresses pass through. */
 export function withBase(path: string, base: string): string {

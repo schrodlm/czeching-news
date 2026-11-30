@@ -1,7 +1,8 @@
 ---
-// The frame of every page, as draft B (Dálnopis) draws it: the masthead's wire line (the brand,
-// the date and number of the edition the page is about), the nav, the braille signal strip, the
-// full-width AI band, then the column with an optional side panel, and the footer with its art.
+// The frame of every page, as draft B (Dálnopis) draws it: the masthead's way back to my personal
+// site, its wire line (the brand, the date and number of the edition the page is about), the nav,
+// the braille signal strip, the full-width AI band, then the column with an optional side panel,
+// and the footer with its art.
 //
 // Slots: the default one is the column (.col); "side" is the panel beside it on wide screens, an
 // `<aside class="side">` the page brings, since its label and contents differ per page.
@@ -11,7 +12,7 @@ import Braille from '../components/Braille.astro';
 import { ART } from '../lib/art';
 import { editions } from '../lib/catalog';
 import { numericDate, pragueTime, weekday } from '../lib/editions';
-import { DESCRIPTION, ISSUES, NAME, NAV, link, type Section } from '../lib/site';
+import { DESCRIPTION, HOME, ISSUES, NAME, NAV, link, type Section } from '../lib/site';
 
 interface Props {
   /** The page's own name; the tab reads "<title> · czeching_news", or the name alone. */
@@ -47,6 +48,7 @@ const built = pragueTime(new Date());
   <body>
     <a class="skip" href="#obsah">Přeskočit na obsah</a>
     <header class="mast frame">
+      <p class="away"><a href={HOME}>← zpět na schrodlm.github.io</a></p>
       <p class="mast-line">
         <a class="brand" href={link('/')}>czeching<b>_</b>news</a>
         {
