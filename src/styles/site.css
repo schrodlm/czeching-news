@@ -139,16 +139,6 @@ figure img { display: block; width: 100%; height: auto; background: var(--sand-d
 figcaption { font: 400 13px/1.5 var(--mono); color: var(--muted); margin-top: 6px; }
 figcaption .credit { color: var(--bark); }
 
-/* table of contents beside the column */
-.toc { position: sticky; top: 24px; font: 400 13px/1.45 var(--mono); padding-left: 18px; border-left: 1px solid var(--rule); }
-.toc h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--earth); margin: 0 0 8px; }
-.toc .grp { color: var(--muted); text-transform: uppercase; letter-spacing: .07em; font-size: 11px; margin: 12px 0 2px; }
-.toc ol { list-style: none; margin: 0; padding: 0; }
-.toc a { display: grid; grid-template-columns: 2em 1fr; padding: 4px 0; color: var(--ink); text-decoration: none; }
-.toc a:hover { color: var(--river); }
-.toc a span:first-child { color: var(--canopy); font-weight: 600; }
-.toc .up { display: inline-block; margin-top: 12px; padding: 6px 0; color: var(--river); }
-
 /* previous / next */
 .ed-nav { margin: 40px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: var(--mono); }
 .ed-nav a, .ed-nav .off { display: block; padding: 12px 14px; border: 1px solid var(--rule); background: var(--paper); text-decoration: none; }
@@ -156,7 +146,6 @@ figcaption .credit { color: var(--bark); }
 .ed-nav small { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; }
 .ed-nav strong { font-size: 15px; font-weight: 600; }
 .ed-nav .off { color: var(--muted); background: transparent; border-style: dashed; }
-.home { display: inline-block; margin: 14px 0 0; padding: 10px 0; font: 600 15px/1 var(--mono); }
 
 /* footer */
 /* padding-block only: the sides keep .frame's gutter, so the footer lines up with the column. */
@@ -219,7 +208,3 @@ figcaption .credit { color: var(--bark); }
    (12px) line up over the columns instead of crowding to the left as in the draft. */
 .ledger-head { font-size: 17px; padding-inline: 0; }
 .ledger-head span { font-size: 12px; }
-
-/* The draft's contents list used short titles; real headings are full sentences, so eleven of
-   them can be taller than a laptop screen. The sticky list then scrolls on its own. */
-.toc { max-height: calc(100vh - 48px); overflow-y: auto; }
