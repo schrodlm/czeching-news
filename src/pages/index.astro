@@ -9,7 +9,7 @@ import SecHead from '../components/SecHead.astro';
 import Page from '../layouts/Page.astro';
 import { ART } from '../lib/art';
 import { editions } from '../lib/catalog';
-import { byMonth, dayBefore, fromWeekday, longDate, numericDate, plural, shortDate, storiesCount } from '../lib/editions';
+import { byMonth, dayBefore, fromWeekday, longDate, plural, shortDate } from '../lib/editions';
 import { editionPath, link } from '../lib/site';
 
 const all = await editions();
@@ -61,31 +61,6 @@ const months = byMonth(all, (edition) => edition.date);
           </>
         ))}
       </section>
-    )
-  }
-  {
-    today && (
-      <aside slot="side" class="side" aria-label="O vydání">
-        <Braille rows={ART.mast} class="side-art" />
-        <div class="side-card">
-          <p>
-            <b>vydání č. {today.no}</b>
-            <br />
-            vyšlo {numericDate(today.date)}, 6:00
-            <br />
-            {storiesCount(today.data.stories.length)} · {plural(today.data.sections.length, 'rubrika', 'rubriky', 'rubrik')}
-            <br />
-            {today.data.minutes} min čtení
-          </p>
-          <p>
-            {today.data.sections.map((section, i) => (
-              <>
-                {i > 0 && <br />}§{section.no} {section.name} · {section.stories.length}
-              </>
-            ))}
-          </p>
-        </div>
-      </aside>
     )
   }
 </Page>
