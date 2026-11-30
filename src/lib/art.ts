@@ -1,6 +1,6 @@
-// The braille drawings of draft B (Dálnopis): the small wave under each section heading and the
-// map of Czechia in the footer. Each is a set of dots packed into braille cells of 2 × 4 dots and
-// set in Garden Braille (src/styles/fonts.css), whose dots sit on one even grid.
+// The braille drawings of draft B (Dálnopis): the map of Czechia in the footer. Each is a set of
+// dots packed into braille cells of 2 × 4 dots and set in Garden Braille (src/styles/fonts.css),
+// whose dots sit on one even grid.
 // Ported from the draft's art.py; art.test.ts checks every drawing against its output.
 
 type Dots = Set<string>;
@@ -34,26 +34,6 @@ function braille(dots: Dots, w: number, h: number): string[] {
     if (x >= 0 && x < w && y >= 0 && y < h) grid[Math.floor(y / 4)]![Math.floor(x / 2)]! |= BITS[y % 4]![x % 2]!;
   }
   return grid.map((row) => row.map((cell) => String.fromCodePoint(0x2800 + cell)).join(''));
-}
-
-function line(dots: Dots, x0: number, y0: number, x1: number, y1: number): void {
-  const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 1);
-  for (let i = 0; i <= n; i++) dots.add(key(round(x0 + ((x1 - x0) * i) / n), round(y0 + ((y1 - y0) * i) / n)));
-}
-
-/** A short wave that swells and fades, the divider under a section heading. */
-export function smallWave(w: number, h = 4): string[] {
-  const dots: Dots = new Set();
-  let prev: number | undefined;
-  for (let x = 0; x < w; x++) {
-    const t = x / (w - 1);
-    const amp = 1.5 * Math.sin(Math.PI * t);
-    const y = round(1.5 - amp * Math.sin(x * 0.9));
-    if (prev !== undefined && prev !== y) line(dots, x, prev, x, y);
-    dots.add(key(x, y));
-    prev = y;
-  }
-  return braille(dots, w, h);
 }
 
 // The border of Czechia, coarsely, as (longitude, latitude).
@@ -105,8 +85,6 @@ export function czechia(w = 64, h = 36): string[] {
 
 /** The drawings at the sizes draft B uses them, as rows of braille text. */
 export const ART = {
-  /** Under every section heading (`.strip.divider`). */
-  wave: smallWave(48, 4),
   /** In the footer, beside the colophon. */
   map: czechia(64, 36),
 } as const;
