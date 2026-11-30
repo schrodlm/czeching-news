@@ -144,6 +144,13 @@ describe('an edition', () => {
     expect(data!.stories[0]!.minutes).toBe(3);
   });
 
+  test('keeps the reading time in the data and off the story', async () => {
+    const { html, edition: data } = await rendered();
+    expect(data!.stories.map((story) => story.minutes)).toEqual([1, 1]);
+    expect(html).not.toContain('min čtení');
+    expect(html).not.toContain('class="tag"');
+  });
+
   test('warns of what doesn\'t fit the contract and leaves it out', async () => {
     const { html, warnings } = await render('Úvod.\n\n## Sport\n\n### Gól.\n\nText.\n\n## Česko\n\nBez zprávy.\n\n### Zpráva.\n\nJen text.', { vault });
     expect(html).not.toContain('Úvod');
