@@ -1,7 +1,7 @@
-// The braille drawings of draft B (Dálnopis): the signal strip under the masthead and above the
-// footer, the small wave under each section heading, the map of Czechia in the footer and the
-// radio mast beside the front page. Each is a set of dots packed into braille cells of 2 × 4 dots
-// and set in Garden Braille (src/styles/fonts.css), whose dots sit on one even grid.
+// The braille drawings of draft B (Dálnopis): the small wave under each section heading, the map
+// of Czechia in the footer and the radio mast beside the front page. Each is a set of dots packed
+// into braille cells of 2 × 4 dots and set in Garden Braille (src/styles/fonts.css), whose dots
+// sit on one even grid.
 // Ported from the draft's art.py; art.test.ts checks every drawing against its output.
 
 type Dots = Set<string>;
@@ -40,29 +40,6 @@ function braille(dots: Dots, w: number, h: number): string[] {
 function line(dots: Dots, x0: number, y0: number, x1: number, y1: number): void {
   const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 1);
   for (let i = 0; i <= n; i++) dots.add(key(round(x0 + ((x1 - x0) * i) / n), round(y0 + ((y1 - y0) * i) / n)));
-}
-
-/** Teleprinter pulses on the left that turn into a radio wave on the right: the wire line. */
-export function signal(w: number, h = 8, seed = 0): string[] {
-  const dots: Dots = new Set();
-  const mid = (h - 1) / 2;
-  const bits = [1, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1, 0]; // a 'character' on the wire
-  const split = Math.floor(w * 0.3);
-  let prev: number | undefined;
-  for (let x = 0; x < w; x++) {
-    let y: number;
-    if (x < split) {
-      y = bits[Math.floor(x / 4) % bits.length] ? 1 : h - 2;
-    } else {
-      const t = (x - split) / (w - split);
-      const amp = (h / 2 - 0.6) * (0.25 + 0.75 * Math.sin(Math.PI * t) ** 0.7);
-      y = round(mid - amp * Math.sin(x * 0.42 + seed));
-    }
-    if (prev !== undefined && prev !== y) line(dots, x, prev, x, y);
-    dots.add(key(x, y));
-    prev = y;
-  }
-  return braille(dots, w, h);
 }
 
 /** A short wave that swells and fades, the divider under a section heading. */
@@ -161,10 +138,6 @@ export function mast(w = 48, h = 44): string[] {
 
 /** The drawings at the sizes draft B uses them, as rows of braille text. */
 export const ART = {
-  /** Under the masthead nav; 130 cells, clipped by `.strip` on narrow screens. */
-  signal: signal(260, 8),
-  /** Above the footer: the same wire, shifted in phase. */
-  signalFoot: signal(260, 8, 1.7),
   /** Under every section heading (`.strip.divider`). */
   wave: smallWave(48, 4),
   /** In the footer, beside the colophon. */

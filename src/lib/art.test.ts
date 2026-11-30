@@ -4,8 +4,6 @@ import { ART } from './art';
 import draft from './art.fixture.json';
 
 test.each([
-  ['signal', 'signal'],
-  ['signalFoot', 'signal_foot'],
   ['wave', 'wave'],
   ['map', 'map'],
   ['mast', 'mast'],
