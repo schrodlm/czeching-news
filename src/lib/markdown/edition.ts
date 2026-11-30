@@ -1,7 +1,6 @@
 import { hastToHtml } from 'satteri';
-import { ART } from '../art';
 import { type KostceItem, type RenderedEdition, type SectionInfo, SECTIONS, type SectionName, type StoryInfo } from '../edition-model';
-import { shortDate, storyCount } from './czech';
+import { shortDate } from './czech';
 import { type Child, type Element, h, isBlank, isElement, lines, prop, type Root, text, textOf } from './hast';
 import { figureKind } from './media';
 import { assignHeadingIds, clean, descendants, labelled, safeDecode, splitAtDots } from './structure';
@@ -88,10 +87,8 @@ export function structureEdition(input: Root, warn: (message: string) => void): 
     html.push(
       h('section', { className: ['section'], ariaLabelledby: id }, lines([
         h('div', { className: ['sec-head'] }, [
-          h('h2', { id }, [h('span', { className: ['no'] }, [text(`§${no}`)]), ...section.heading.children]),
-          h('span', { className: ['count'] }, [text(storyCount(built.length))]),
+          h('h2', { id }, section.heading.children),
         ]),
-        h('div', { className: ['strip', 'divider'] }, [h('div', { className: ['braille'], ariaHidden: 'true' }, [text(ART.wave.join('\n'))])]),
         ...built.map((story) => story.article),
       ])),
     );

@@ -1,19 +1,14 @@
 ---
-// A section's heading as the front page lists it: "§1 SVĚT ───── 4 zprávy". The edition page's
-// section headings come from the pipeline, in the same markup (docs/html.md).
+// A section's heading as the front page and a topic page show it: "ARCHIV ─────". The edition
+// page's section headings come from the pipeline, in the same markup (docs/html.md).
 interface Props {
-  /** What stands before the name: `§1`, or `≡` for the archive. */
-  no: string;
   name: string;
-  /** The text at the end of the rule. */
-  count: string;
   id?: string;
 }
 
-const { no, name, count, id } = Astro.props;
+const { name, id } = Astro.props;
 ---
 
 <div class="sec-head">
-  <h2 id={id}><span class="no">{no}</span>{name}</h2>
-  <span class="count">{count}</span>
+  <h2 id={id}>{name}</h2>
 </div>
