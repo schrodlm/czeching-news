@@ -40,12 +40,10 @@ const { Content } = await render(topic);
       <section class="section" aria-labelledby="zpravy-k-tematu">
         <SecHead id="zpravy-k-tematu" name="Zprávy k tématu" />
         <Ledger
-          head={false}
           rows={stories.map(({ edition, story }) => ({
             href: `${link(editionPath(edition.date))}#${story.id}`,
             date: edition.date,
             text: story.heading,
-            no: edition.no,
           }))}
         />
       </section>

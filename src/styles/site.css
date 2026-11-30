@@ -77,16 +77,13 @@ h1 { font-size: 30px; letter-spacing: -.015em; }
   margin: 28px 0 6px; display: flex; gap: 12px; align-items: center; }
 .ledger-month::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
 .ledger { list-style: none; margin: 0; padding: 0; }
-.ledger a { display: grid; grid-template-columns: 4.6em 2em 1fr auto; gap: 2px 14px; align-items: baseline;
+.ledger a { display: grid; grid-template-columns: 4.6em 2em 1fr; gap: 2px 14px; align-items: baseline;
   padding: 9px 8px; margin: 0 -8px; color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--rule); }
 .ledger a:hover { background: var(--paper); }
 .ledger a:hover .d { color: var(--river); text-decoration: underline; text-underline-offset: 3px; }
 .ledger .dt { font: 600 14px/1.5 var(--mono); color: var(--ink); }
 .ledger .dy { font: 400 14px/1.5 var(--mono); color: var(--muted); }
 .ledger .d { font-size: 16px; line-height: 1.5; }
-.ledger .no { font: 400 13px/1.5 var(--mono); color: var(--pebble); }
-.ledger-head { display: grid; grid-template-columns: 4.6em 2em 1fr auto; gap: 0 14px; padding: 0 0 4px;
-  font: 400 12px/1 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 
 /* stories */
 .section { margin: 48px 0 0; }
@@ -160,9 +157,7 @@ figcaption .credit { color: var(--bark); }
   h1 { font-size: 24px; }
   .story h3 { font-size: 20px; }
   .kostce { padding: 14px 14px 6px; }
-  .ledger-head { display: none; }
   .ledger a { grid-template-columns: auto auto 1fr; padding: 10px 8px; }
-  .ledger .no { text-align: right; }
   .ledger .d { grid-column: 1 / -1; }
   .story-foot > div { grid-template-columns: 1fr; }
   .story-foot .lbl { padding-top: 4px; }
@@ -194,7 +189,3 @@ figcaption .credit { color: var(--bark); }
 .topic-body > h2::after, .prose h2::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: .4em; }
-/* The ledger's column titles: the grid's em widths are taken at the rows' 17px, so the titles
-   (12px) line up over the columns instead of crowding to the left as in the draft. */
-.ledger-head { font-size: 17px; padding-inline: 0; }
-.ledger-head span { font-size: 12px; }
