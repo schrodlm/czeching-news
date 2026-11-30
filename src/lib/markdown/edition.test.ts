@@ -62,6 +62,14 @@ describe('an edition', () => {
     expect(html).toContain('<div class="sec-head"><h2 id="umělá-inteligence">Umělá inteligence</h2></div>');
   });
 
+  test('heads a section with no number, story count or wave', async () => {
+    const { html } = await rendered();
+    expect(html).not.toContain('§');
+    expect(html).not.toContain('class="count"');
+    expect(html).not.toContain('divider');
+    expect(html).not.toContain('braille');
+  });
+
   test('numbers its stories across the sections and puts every part in its place', async () => {
     const { html } = await rendered();
     const second = html.slice(html.indexOf('<article class="story" aria-labelledby="druhá-zpráva">'));
