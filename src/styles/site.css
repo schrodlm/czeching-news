@@ -148,9 +148,6 @@ figcaption .credit { color: var(--bark); }
 .toc a:hover { color: var(--river); }
 .toc a span:first-child { color: var(--canopy); font-weight: 600; }
 .toc .up { display: inline-block; margin-top: 12px; padding: 6px 0; color: var(--river); }
-.side-art { color: var(--wing); margin: 8px 0 18px; }
-.side-card { font: 400 13px/1.7 var(--mono); color: var(--muted); padding-left: 18px; border-left: 1px solid var(--rule); }
-.side-card b { color: var(--ink); font-weight: 600; }
 
 /* previous / next */
 .ed-nav { margin: 40px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: var(--mono); }
