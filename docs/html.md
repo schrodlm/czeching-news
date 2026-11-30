@@ -16,9 +16,8 @@ links, wikilinks) renders as usual inside every part below.
 | part | rendered by | from |
 | --- | --- | --- |
 | masthead, footer | pages | — |
-| `<h1>`, meta line, ed-nav, table of contents | pages | front matter, `RenderedEdition` |
+| `<h1>`, meta line, ed-nav | pages | front matter, `RenderedEdition` |
 | Dnes v kostce (edition and front page) | pages | `RenderedEdition.kostce` |
-| front page story lists (`.wire`) | pages | `RenderedEdition.sections` |
 | the news sections and their stories | **pipeline** | the body, `RenderedEdition.html` |
 | a topic's body | **pipeline** | the topic note, `RenderedTopic.html` |
 
@@ -194,13 +193,15 @@ inteligence` to `BASE/o-projektu/`; on a phone the link wraps under the brand an
 hides), `nav ul.nav` with `[Dnes] [Archiv] [Témata] [O projektu]` (the current one
 `aria-current="page"`, written `[>Dnes]`); the masthead ends in a thin rule, its bottom border.
 That link is the page's AI disclosure; there is no band under the masthead and no braille strip
-above or below it. Then `main#obsah.frame` > `.layout` > `.col` + `aside.side` (`nav.toc` on an
-edition, `ART.mast` and `.side-card` on the front page); `.page-head` with `<h1>` and `.meta`;
-`section.kostce` > `ol` > `li` > `a.ref` (`→ 01`) + `<span>` summary; `nav.ed-nav` with `a.prev`,
-`a.next` or `span.off`; `footer.foot.frame` with `ART.map` in `.foot-map`, and `.foot-text`,
-whose sentence about the AI and the two sources is the second disclosure and whose last line is
-the same `p.away`. `vydani.html` and `index.html` of draft B show each in place, apart from the
-band and strips they still draw.
+above or below it. Then `main#obsah.frame`, the page's single column, with nothing beside it:
+masthead, column and footer share one `.frame` at the reading measure. `.page-head` with `<h1>`
+and `.meta`; `section.kostce` > `ol` > `li` > `a.ref` (`→ 01`) + `<span>` summary; `nav.ed-nav`
+with `a.prev`, `a.next` or `span.off`; `footer.foot.frame` with `ART.map` in `.foot-map`, and
+`.foot-text`, whose sentence about the AI and the two sources is the second disclosure and whose
+last line is the same `p.away`. `vydani.html` and `index.html` of draft B show each in place, apart from the
+band and strips they still draw, the edition's table of contents, the front page's side panel
+and its list of every story: each headline shows once, in its edition, and the front page leads
+from Dnes v kostce to `a.cta` `Číst celé vydání →`.
 
 ## Data for pages
 
