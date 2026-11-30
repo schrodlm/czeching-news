@@ -1,11 +1,8 @@
 ---
 // The frame of every page, as draft B (Dálnopis) draws it: the masthead's way back to my personal
 // site, its wire line (the brand and that the news are written by AI, linking to how), the nav,
-// a thin rule, then the column with an optional side panel, and the footer with its map, which
-// ends with the same way back.
-//
-// Slots: the default one is the column (.col); "side" is the panel beside it on wide screens, an
-// `<aside class="side">` the page brings, since its label and contents differ per page.
+// a thin rule, then the page's single column (the default slot, main#obsah), and the footer with
+// its map, which ends with the same way back.
 import '../styles/fonts.css';
 import '../styles/site.css';
 import Braille from '../components/Braille.astro';
@@ -63,12 +60,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
       </nav>
     </header>
     <main id="obsah" class="frame">
-      <div class="layout">
-        <div class="col">
-          <slot />
-        </div>
-        <slot name="side" />
-      </div>
+      <slot />
     </main>
     <footer class="foot frame">
       <div class="foot-body">
