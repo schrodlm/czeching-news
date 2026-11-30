@@ -6,7 +6,6 @@ import Ledger from '../../components/Ledger.astro';
 import SecHead from '../../components/SecHead.astro';
 import Page from '../../layouts/Page.astro';
 import { editions, storiesByTopic, topics, type Appearance } from '../../lib/catalog';
-import { storiesCount } from '../../lib/editions';
 import { editionPath, link } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -29,7 +28,7 @@ const { Content } = await render(topic);
 <Page title={topic.data.title} section="Témata" description={topic.data.description}>
   <header class="page-head">
     <h1>{topic.data.title}</h1>
-    <p class="meta">téma<span class="sep">·</span>{storiesCount(stories.length)}<span class="sep">·</span><a href={link('/temata/')}>všechna témata</a></p>
+    <p class="meta"><a href={link('/temata/')}>všechna témata</a></p>
   </header>
   <p class="lede">{topic.data.description}</p>
   <div class="topic-body">

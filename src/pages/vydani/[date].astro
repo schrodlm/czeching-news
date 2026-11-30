@@ -6,7 +6,7 @@ import { render } from 'astro:content';
 import Kostce from '../../components/Kostce.astro';
 import Page from '../../layouts/Page.astro';
 import { editions, type Edition } from '../../lib/catalog';
-import { dayBefore, fromWeekday, numericDate, shortDate, storiesCount, weekday } from '../../lib/editions';
+import { dayBefore, fromWeekday, numericDate, shortDate, weekday } from '../../lib/editions';
 import { editionPath, link } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -37,9 +37,7 @@ const newsDay = dayBefore(edition.date);
 >
   <header class="page-head">
     <h1>{entry.data.title}</h1>
-    <p class="meta">
-      vydání č. {edition.no}<span class="sep">·</span>zprávy {fromWeekday(newsDay)} {shortDate(newsDay)}<span class="sep">·</span>{storiesCount(data.stories.length)}<span class="sep">·</span>{data.minutes} min čtení
-    </p>
+    <p class="meta">zprávy {fromWeekday(newsDay)} {shortDate(newsDay)}</p>
   </header>
   <Kostce items={data.kostce} />
   <Content />
