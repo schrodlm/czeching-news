@@ -29,9 +29,10 @@ front page shows the same block with links into the edition page.
 - **Story number** `n`: 1-based in document order across the edition, shown as two digits.
 - **Section number** `no`: the section's place in `Svět, Česko, Umělá inteligence, Informatika`
   (1–4), kept when an earlier section is missing (no Česko: Umělá inteligence is still §3).
+  It stays in the data; no page shows it.
 - **Reading time** `minutes`: the words of the story from Ve zkratce through Protiargumenty
   (heading, media, Zdroje and Souvisí excluded), at 200 words a minute, rounded up, at least 1.
-  The edition's time is the sum.
+  The edition's time is the sum. It stays in the data; no page shows it.
 - **Topics** of a story: the slugs of existing topics it links to anywhere, each once. The topic
   list counts a topic's stories from these; a topic page lists the stories that link to it,
   newest edition first.
@@ -45,23 +46,21 @@ One per section present, in order:
 ```html
 <section class="section" aria-labelledby="svět">
   <div class="sec-head">
-    <h2 id="svět"><span class="no">§1</span>Svět</h2>
-    <span class="count">4 zprávy</span>
+    <h2 id="svět">Svět</h2>
   </div>
-  <div class="strip divider"><div class="braille" aria-hidden="true">⠴⠒⠦…</div></div>
   <article class="story">…</article>
   <article class="story">…</article>
 </section>
 ```
 
-- `.count` is Czech-plural: `1 zpráva`, `2`–`4 zprávy`, `5 zpráv` and more.
-- The divider is `ART.wave` from `src/lib/art.ts`, its rows joined by `\n` (one row today).
+The head is the section's name and a rule the CSS draws after it to the column's edge: no
+number, no story count, no drawing under it.
 
 ## A story
 
 ```html
 <article class="story" aria-labelledby="ID">
-  <p class="story-meta"><span class="n">01</span><span class="tag">Svět</span><span>3 min čtení</span></p>
+  <p class="story-meta"><span class="n">01</span></p>
   <h3 id="ID">Heading of the story, a full sentence</h3>
   <p class="tldr"><span class="lbl">Ve zkratce</span>One sentence.</p>
   [image figure]
@@ -82,7 +81,10 @@ One per section present, in order:
 
 - `ID` is the heading's id (above); the article carries no id of its own. The CSS gives the
   `<h3>` a scroll margin so a jump to it keeps the story's number in view.
-- `.story-meta`: the two-digit number, the section's name, `N min čtení`.
+- `.story-meta`: the two-digit number alone, which the kostce's `→ 01` points at. The section
+  stands in its head above, and the reading time is not shown.
+- `.tldr .lbl` stays in the HTML but the CSS hides it from sight, so a screen reader still says
+  `Ve zkratce`; the green rule beside the sentence marks it for the eye.
 - The labels lose their colon and bold: `**Proč na tom záleží:** text` becomes the `<h4>` and a
   `<p>` with the text. `<h4 class="lbl">` is not fed to `headingIds()`.
 - **Media moves** to where the draft shows it, whatever its place in the markdown: an image
@@ -177,12 +179,17 @@ The paragraphs as `<p>`, then the Vývoj list as a ledger:
 ```html
 <h2 id="vývoj">Vývoj</h2>
 <ol class="ledger">
-  <li><a href="BASE/vydani/2026-11-22/#ID"><span class="dt">22. 11.</span><span class="dy">ne</span><span class="d">Jednání o příměří se po týdnu obnovila.</span><span class="no">č.&nbsp;1</span></a></li>
+  <li><a href="BASE/vydani/2026-11-22/#ID"><span class="dt">22. 11.</span><span class="dy">ne</span><span class="d">Jednání o příměří se po týdnu obnovila.</span></a></li>
 </ol>
 ```
 
-`.dt` the edition's date as `D. M.`, `.dy` its weekday (`po út st čt pá so ne`), `.d` the alias,
-`.no` the edition number. A line whose target is missing is a `<li>` with the plain text.
+`.dt` the edition's date as `D. M.`, `.dy` its weekday (`po út st čt pá so ne`), `.d` the alias.
+A row reads `22. 11.  ne  Jednání o příměří…`, with no column titles and no edition number. A
+line whose target is missing is a `<li>` with the plain text.
+
+The pages draw the same `ol.ledger` with `Ledger.astro`: the front page's archive, under a
+`.sec-head` reading `Archiv` and one `h3.ledger-month` per month, one row per edition with its
+description; a topic page, under `Zprávy k tématu`, one row per story that links to the topic.
 
 ## Page chrome, for the pages
 
@@ -195,7 +202,9 @@ hides), `nav ul.nav` with `[Dnes] [Archiv] [Témata] [O projektu]` (the current 
 That link is the page's AI disclosure; there is no band under the masthead and no braille strip
 above or below it. Then `main#obsah.frame`, the page's single column, with nothing beside it:
 masthead, column and footer share one `.frame` at the reading measure. `.page-head` with `<h1>`
-and `.meta`; `section.kostce` > `ol` > `li` > `a.ref` (`→ 01`) + `<span>` summary; `nav.ed-nav`
+and `.meta`, one short thing: the news day on the front page (`úterý 24. listopadu 2026`), `zprávy
+z úterý 24. 11.` on an edition, a line on what topics are on the topic list, and a link to all
+topics on a topic page; `section.kostce` > `ol` > `li` > `a.ref` (`→ 01`) + `<span>` summary; `nav.ed-nav`
 with `a.prev`, `a.next` or `span.off`; `footer.foot.frame` with `ART.map` in `.foot-map`, and
 `.foot-text`, whose sentence about the AI and the two sources is the second disclosure and whose
 last line is the same `p.away`. `vydani.html` and `index.html` of draft B show each in place, apart from the
