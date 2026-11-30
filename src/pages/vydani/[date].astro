@@ -35,7 +35,6 @@ const newsDay = dayBefore(edition.date);
   title={`Přehled zpráv – ${numericDate(edition.date)}`}
   description={`Vydání č. ${edition.no}, zprávy ${fromWeekday(newsDay)} ${numericDate(newsDay)}: ${entry.data.description}`}
   section="Archiv"
-  edition={{ date: edition.date, no: edition.no }}
 >
   <header class="page-head">
     <h1>{entry.data.title}</h1>
