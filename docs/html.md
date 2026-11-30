@@ -15,7 +15,7 @@ links, wikilinks) renders as usual inside every part below.
 
 | part | rendered by | from |
 | --- | --- | --- |
-| masthead, AI band, footer | pages | — |
+| masthead, footer | pages | — |
 | `<h1>`, meta line, ed-nav, table of contents | pages | front matter, `RenderedEdition` |
 | Dnes v kostce (edition and front page) | pages | `RenderedEdition.kostce` |
 | front page story lists (`.wire`) | pages | `RenderedEdition.sections` |
@@ -189,15 +189,18 @@ The paragraphs as `<p>`, then the Vývoj list as a ledger:
 
 Not the pipeline's, listed so the edition page matches the draft: `.mast.frame` opening with
 `p.away` (a link back to my personal site, `← zpět na schrodlm.github.io`), then `.mast-line`
-(`.brand` `czeching<b>_</b>news`, `.sep` `──`, the date, the edition number), `nav ul.nav` with
-`[Dnes] [Archiv] [Témata] [O projektu]` (the current one `aria-current="page"`, written `[>Dnes]`),
-`.strip` with `ART.signal`; `.ai-band` > `p.ai-note.frame` with `.ai-mark` `■ AI` and a link to
-`BASE/o-projektu/`; `main#obsah.frame` > `.layout` > `.col` + `aside.side` (`nav.toc` on an edition,
-`ART.mast` and `.side-card` on the front page); `.page-head` with `<h1>` and `.meta`;
+(`.brand` `czeching<b>_</b>news`, `.sep.first` `──`, and a muted link `zprávy píše umělá
+inteligence` to `BASE/o-projektu/`; on a phone the link wraps under the brand and the `.sep`
+hides), `nav ul.nav` with `[Dnes] [Archiv] [Témata] [O projektu]` (the current one
+`aria-current="page"`, written `[>Dnes]`); the masthead ends in a thin rule, its bottom border.
+That link is the page's AI disclosure; there is no band under the masthead and no braille strip
+above or below it. Then `main#obsah.frame` > `.layout` > `.col` + `aside.side` (`nav.toc` on an
+edition, `ART.mast` and `.side-card` on the front page); `.page-head` with `<h1>` and `.meta`;
 `section.kostce` > `ol` > `li` > `a.ref` (`→ 01`) + `<span>` summary; `nav.ed-nav` with `a.prev`,
-`a.next` or `span.off`; `footer.foot.frame` with `ART.signalFoot`, `ART.map` in `.foot-map`, and
-`.foot-text`, whose last line is the same `p.away`. `vydani.html` and `index.html` of draft B show
-each in place.
+`a.next` or `span.off`; `footer.foot.frame` with `ART.map` in `.foot-map`, and `.foot-text`,
+whose sentence about the AI and the two sources is the second disclosure and whose last line is
+the same `p.away`. `vydani.html` and `index.html` of draft B show each in place, apart from the
+band and strips they still draw.
 
 ## Data for pages
 
