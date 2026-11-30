@@ -47,13 +47,6 @@ p { margin: 0 0 .9em; }
 .nav a[aria-current] { color: var(--canopy); font-weight: 600; }
 .mast .strip { color: var(--wing); margin: 6px 0 0; }
 
-/* AI disclaimer: a full-width sage band under the masthead, the same on every page */
-.ai-band { margin: 14px 0 0; padding-block: 11px; background: var(--sage); border-block: 1px solid var(--rule); }
-.ai-note { display: flex; gap: 12px; align-items: baseline; margin: 0 auto;
-  font: 400 14px/1.6 var(--mono); color: var(--ink); }
-.ai-mark { flex: none; font-weight: 600; color: var(--canopy); white-space: nowrap; }
-.ai-note a { white-space: nowrap; }
-
 /* layout */
 .layout { display: block; padding: 34px 0 48px; }
 .col { max-width: var(--col); min-width: 0; }
@@ -200,8 +193,6 @@ figcaption .credit { color: var(--bark); }
   .mast .strip { font-size: 12px; }
   h1 { font-size: 24px; }
   .story h3 { font-size: 20px; }
-  .ai-note { flex-direction: column; gap: 2px; font-size: 13.5px; }
-  .ai-note a { display: inline-block; padding: 6px 0 0; }
   .kostce { padding: 14px 14px 6px; }
   .wire a { grid-template-columns: 2.2em 1fr; }
   .wire .min { grid-column: 2; padding-top: 4px; }
