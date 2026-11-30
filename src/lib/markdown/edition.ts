@@ -202,11 +202,8 @@ function buildStory(draft: Draft, n: number, warn: (message: string) => void): {
   const foot = [sources, related].filter((row): row is Element => row !== undefined);
 
   const article = h('article', { className: ['story'], ariaLabelledby: id }, lines([
-    h('p', { className: ['story-meta'] }, [
-      h('span', { className: ['n'] }, [text(String(n).padStart(2, '0'))]),
-      h('span', { className: ['tag'] }, [text(draft.section)]),
-      h('span', {}, [text(`${minutes} min čtení`)]),
-    ]),
+    // The number alone: the kostce's "→ 01" points at it. The reading time stays in the data.
+    h('p', { className: ['story-meta'] }, [h('span', { className: ['n'] }, [text(String(n).padStart(2, '0'))])]),
     draft.heading,
     ...flow,
     ...(foot.length > 0 ? [h('footer', { className: ['story-foot'] }, lines(foot))] : []),
