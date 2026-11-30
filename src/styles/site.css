@@ -46,14 +46,9 @@ p { margin: 0 0 .9em; }
 .nav a:hover { color: var(--river); }
 .nav a[aria-current] { color: var(--canopy); font-weight: 600; }
 
-/* layout */
-.layout { display: block; padding: 34px 0 48px; }
-.col { max-width: var(--col); min-width: 0; }
-.side { display: none; }
-@media (min-width: 1100px) {
-  .layout { display: grid; grid-template-columns: var(--col) 1fr; column-gap: var(--gutter); }
-  .side { display: block; }
-}
+/* the page's one column, at the reading measure */
+main.frame { padding-block: 34px 48px; }
+main.frame > * { max-width: var(--col); }
 
 /* small mono labels */
 .lbl { display: inline-block; font: 600 12px/1.4 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--earth); }
