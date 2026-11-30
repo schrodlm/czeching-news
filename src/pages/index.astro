@@ -1,6 +1,7 @@
 ---
-// The front page: "Co se stalo včera", the newest edition at a glance (its kostce and every story,
-// numbered, by section), then the archive of all editions by month. With no edition yet, a note.
+// The front page: "Co se stalo včera", the newest edition at a glance (its kostce and a link into
+// it), then the archive of all editions by month. With no edition yet, a note. The headlines
+// themselves are listed once, in the edition.
 import Braille from '../components/Braille.astro';
 import Kostce from '../components/Kostce.astro';
 import Ledger from '../components/Ledger.astro';
@@ -14,10 +15,6 @@ import { editionPath, link } from '../lib/site';
 const all = await editions();
 const today = all[0];
 const months = byMonth(all, (edition) => edition.date);
-const two = (n: number) => String(n).padStart(2, '0');
-
-// "Všech 11 zpráv vydání", "Obě zprávy vydání", "Jediná zpráva vydání".
-const allStories = (n: number) => (n === 1 ? 'Jediná zpráva vydání' : n === 2 ? 'Obě zprávy vydání' : `Všech ${n} zpráv vydání`);
 ---
 
 <Page
@@ -36,28 +33,7 @@ const allStories = (n: number) => (n === 1 ? 'Jediná zpráva vydání' : n === 
           </p>
         </header>
         <Kostce items={today.data.kostce} edition={today.date} />
-        <section class="section" aria-labelledby="zpravy-h">
-          <h2 id="zpravy-h" class="lbl list-head">
-            {allStories(today.data.stories.length)}
-          </h2>
-          {today.data.sections.map((section) => (
-            <>
-              <SecHead no={`§${section.no}`} name={section.name} count={storiesCount(section.stories.length)} />
-              <ol class="wire">
-                {section.stories.map((story) => (
-                  <li>
-                    <a href={`${link(editionPath(today.date))}#${story.id}`}>
-                      <span class="n">{two(story.n)}</span>
-                      <span class="t">{story.heading}</span>
-                      <span class="min">{story.minutes} min</span>
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </>
-          ))}
-          <a class="cta" href={link(editionPath(today.date))}>Číst celé vydání →</a>
-        </section>
+        <a class="cta" href={link(editionPath(today.date))}>Číst celé vydání →</a>
       </>
     ) : (
       <header class="page-head">
