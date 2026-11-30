@@ -2,7 +2,7 @@
 // The frame of every page, as draft B (Dálnopis) draws it: the masthead's way back to my personal
 // site, its wire line (the brand, the date and number of the edition the page is about), the nav,
 // the braille signal strip, the full-width AI band, then the column with an optional side panel,
-// and the footer with its art.
+// and the footer with its art, which ends with the same way back.
 //
 // Slots: the default one is the column (.col); "side" is the panel beside it on wide screens, an
 // `<aside class="side">` the page brings, since its label and contents differ per page.
@@ -11,7 +11,7 @@ import '../styles/site.css';
 import Braille from '../components/Braille.astro';
 import { ART } from '../lib/art';
 import { editions } from '../lib/catalog';
-import { numericDate, pragueTime, weekday } from '../lib/editions';
+import { numericDate, weekday } from '../lib/editions';
 import { DESCRIPTION, HOME, ISSUES, NAME, NAV, link, type Section } from '../lib/site';
 
 interface Props {
@@ -30,8 +30,6 @@ const edition = Astro.props.edition ?? (newest && { date: newest.date, no: newes
 
 const fullTitle = title ? `${title} · ${NAME}` : NAME;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
-// When the site was built, in Prague's time: the footer says how fresh the page is.
-const built = pragueTime(new Date());
 ---
 
 <!doctype html>
@@ -112,7 +110,7 @@ const built = pragueTime(new Date());
             <li><a href={link('/feed.xml')}>RSS</a></li>
             <li><a href={ISSUES}>Nahlásit chybu</a></li>
           </ul>
-          <p>Sestaveno {built}{newest && ` · vydání č. ${newest.no}`}</p>
+          <p class="away"><a href={HOME}>← zpět na schrodlm.github.io</a></p>
         </div>
       </div>
     </footer>
