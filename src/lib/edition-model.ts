@@ -1,6 +1,6 @@
 // What the markdown pipeline hands the pages for one edition, besides its HTML. The pages build
-// the front page's lists, the edition's table of contents and the topics' backlinks from this,
-// never by parsing the HTML. docs/html.md describes the HTML and how each field is worked out.
+// Dnes v kostce, the edition's meta line and the topics' backlinks from this, never by parsing
+// the HTML. docs/html.md describes the HTML and how each field is worked out.
 
 /** The news sections, in the order an edition gives them. A section's number (§1–§4) is its place here. */
 export const SECTIONS = ['Svět', 'Česko', 'Umělá inteligence', 'Informatika'] as const;
