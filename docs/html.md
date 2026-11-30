@@ -187,7 +187,8 @@ The paragraphs as `<p>`, then the Vývoj list as a ledger:
 
 ## Page chrome, for the pages
 
-Not the pipeline's, listed so the edition page matches the draft: `.mast.frame` with `.mast-line`
+Not the pipeline's, listed so the edition page matches the draft: `.mast.frame` opening with
+`p.away` (a link back to my personal site, `← zpět na schrodlm.github.io`), then `.mast-line`
 (`.brand` `czeching<b>_</b>news`, `.sep` `──`, the date, the edition number), `nav ul.nav` with
 `[Dnes] [Archiv] [Témata] [O projektu]` (the current one `aria-current="page"`, written `[>Dnes]`),
 `.strip` with `ART.signal`; `.ai-band` > `p.ai-note.frame` with `.ai-mark` `■ AI` and a link to
@@ -195,7 +196,8 @@ Not the pipeline's, listed so the edition page matches the draft: `.mast.frame` 
 `ART.mast` and `.side-card` on the front page); `.page-head` with `<h1>` and `.meta`;
 `section.kostce` > `ol` > `li` > `a.ref` (`→ 01`) + `<span>` summary; `nav.ed-nav` with `a.prev`,
 `a.next` or `span.off`; `footer.foot.frame` with `ART.signalFoot`, `ART.map` in `.foot-map`, and
-`.foot-text`. `vydani.html` and `index.html` of draft B show each in place.
+`.foot-text`, whose last line is the same `p.away`. `vydani.html` and `index.html` of draft B show
+each in place.
 
 ## Data for pages
 
