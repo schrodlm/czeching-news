@@ -1,5 +1,4 @@
 import { describe, expect, test } from 'vitest';
-import { ART } from '../art';
 import { countWords, readingMinutes } from './edition';
 import { render } from './render.testing';
 import { vaultOf } from './vault';
@@ -52,17 +51,15 @@ ${story('Druhá zpráva.')}
 const rendered = () => render(edition, { vault });
 
 describe('an edition', () => {
-  test('is its sections, each with its number, count and divider; the kostce is not in the HTML', async () => {
+  test('is its sections, each headed by its name alone; the kostce is not in the HTML', async () => {
     const { html } = await rendered();
     expect(html).not.toContain('kostce');
     expect(html).toContain(
       '<section class="section" aria-labelledby="svět">\n' +
-        '<div class="sec-head"><h2 id="svět"><span class="no">§1</span>Svět</h2><span class="count">1 zpráva</span></div>\n' +
-        `<div class="strip divider"><div class="braille" aria-hidden="true">${ART.wave.join('\n')}</div></div>\n` +
+        '<div class="sec-head"><h2 id="svět">Svět</h2></div>\n' +
         '<article class="story" aria-labelledby="první-zpráva">',
     );
-    // A missing section keeps the numbers of the others: Umělá inteligence is §3 without Česko.
-    expect(html).toContain('<h2 id="umělá-inteligence"><span class="no">§3</span>Umělá inteligence</h2>');
+    expect(html).toContain('<div class="sec-head"><h2 id="umělá-inteligence">Umělá inteligence</h2></div>');
   });
 
   test('numbers its stories across the sections and puts every part in its place', async () => {
