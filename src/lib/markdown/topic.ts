@@ -19,7 +19,6 @@ function ledgerRow(li: Element): Element {
       h('span', { className: ['dt'] }, [text(shortDate(date))]),
       h('span', { className: ['dy'] }, [text(weekday(date))]),
       h('span', { className: ['d'] }, summary),
-      ...(number ? [h('span', { className: ['no'] }, [text(`č.\u00a0${number}`)])] : []),
     ]),
   ]);
 }
