@@ -94,7 +94,6 @@ h1 { font-size: 30px; letter-spacing: -.015em; }
 .story:last-child { border-bottom: 0; }
 .story-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 8px; font: 400 13px/1.4 var(--mono); color: var(--muted); }
 .story-meta .n { font: 600 26px/1 var(--mono); color: var(--canopy); letter-spacing: -.02em; }
-.story-meta .tag { color: var(--earth); text-transform: uppercase; letter-spacing: .07em; }
 /* A wikilink lands on the heading; the margin keeps the story's number above it in view. */
 .story h3 { scroll-margin-top: 56px; font-size: 22px; line-height: 1.35; letter-spacing: -.01em; margin: 0 0 14px; }
 .tldr { padding: 0 0 0 14px; border-left: 2px solid var(--canopy); font-style: italic; color: var(--ink); margin: 0 0 18px; }

@@ -75,7 +75,7 @@ describe('an edition', () => {
     const second = html.slice(html.indexOf('<article class="story" aria-labelledby="druhá-zpráva">'));
     expect(second).toBe(
       '<article class="story" aria-labelledby="druhá-zpráva">\n' +
-        '<p class="story-meta"><span class="n">02</span><span class="tag">Umělá inteligence</span><span>1 min čtení</span></p>\n' +
+        '<p class="story-meta"><span class="n">02</span></p>\n' +
         '<h3 id="druhá-zpráva">Druhá zpráva.</h3>\n' +
         '<p class="tldr"><span class="lbl">Ve zkratce</span>Jedna věta o tom.</p>\n' +
         '<figure><img src="https://example.com/a.jpg" alt="Foto" loading="lazy" decoding="async"><figcaption><span class="credit">Foto: Někdo</span></figcaption></figure>\n' +
