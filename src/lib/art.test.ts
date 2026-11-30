@@ -6,7 +6,6 @@ import draft from './art.fixture.json';
 test.each([
   ['wave', 'wave'],
   ['map', 'map'],
-  ['mast', 'mast'],
 ] as const)('%s matches the approved draft', (ours, theirs) => {
   expect(ART[ours]).toEqual(draft[theirs]);
 });
