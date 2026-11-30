@@ -1,7 +1,7 @@
 ---
 // One edition, as draft B's vydani.html: the heading and meta line, Dnes v kostce, the news
-// sections (the pipeline's HTML, through render()), the previous and next editions, and the
-// sticky table of contents beside the column.
+// sections (the pipeline's HTML, through render()) and the previous and next editions. There is
+// no table of contents: Dnes v kostce points into the stories, and each headline shows once.
 import { render } from 'astro:content';
 import Kostce from '../../components/Kostce.astro';
 import Page from '../../layouts/Page.astro';
@@ -26,7 +26,6 @@ const { Content } = await render(entry);
 const i = all.findIndex((other) => other.date === edition.date);
 const next = all[i - 1];
 const prev = all[i + 1];
-const two = (n: number) => String(n).padStart(2, '0');
 // "zprávy z úterý 24. 11.": the news day, in the genitive.
 const newsDay = dayBefore(edition.date);
 ---
@@ -72,28 +71,4 @@ const newsDay = dayBefore(edition.date);
       )
     }
   </nav>
-  <a class="home" href={link('/')}>↑ Zpět na titulní stranu</a>
-  <aside slot="side" class="side" aria-label="Obsah vydání">
-    <nav class="toc">
-      <h2>Obsah vydání</h2>
-      {
-        data.sections.map((section) => (
-          <>
-            <p class="grp">{section.name}</p>
-            <ol>
-              {section.stories.map((story) => (
-                <li>
-                  <a href={`#${story.id}`}>
-                    <span>{two(story.n)}</span>
-                    <span>{story.heading}</span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </>
-        ))
-      }
-      <a class="up" href="#obsah">↑ Nahoru</a>
-    </nav>
-  </aside>
 </Page>
