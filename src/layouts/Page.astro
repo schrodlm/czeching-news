@@ -1,8 +1,8 @@
 ---
 // The frame of every page, as draft B (Dálnopis) draws it: the masthead's way back to my personal
 // site, its wire line (the brand and that the news are written by AI, linking to how), the nav,
-// the braille signal strip, then the column with an optional side panel,
-// and the footer with its art, which ends with the same way back.
+// a thin rule, then the column with an optional side panel, and the footer with its map, which
+// ends with the same way back.
 //
 // Slots: the default one is the column (.col); "side" is the panel beside it on wide screens, an
 // `<aside class="side">` the page brings, since its label and contents differ per page.
@@ -61,7 +61,6 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
           }
         </ul>
       </nav>
-      <div class="strip"><Braille rows={ART.signal} /></div>
     </header>
     <main id="obsah" class="frame">
       <div class="layout">
@@ -72,7 +71,6 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
       </div>
     </main>
     <footer class="foot frame">
-      <div class="strip"><Braille rows={ART.signalFoot} /></div>
       <div class="foot-body">
         <div class="foot-map"><Braille rows={ART.map} /></div>
         <div class="foot-text">
