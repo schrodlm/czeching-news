@@ -1,0 +1,16 @@
+---
+title: "Vývozní kontrola čipů Nvidia"
+lang: cs
+description: "Tlak USA na Nvidii, aby hlídala, kam míří její čipy, a s tím spojené změny vedení a slyšení v Kongresu."
+tags: [prehled-tema]
+---
+
+Nvidia je největší výrobce grafických čipů pro umělou inteligenci. Spojené státy omezují jejich vývoz do Číny a do zemí, přes které se čipy mohou dostat dál. Úřad BIS při ministerstvu obchodu vydává pravidla a licenční povinnosti, jejichž součástí je od listopadu 2026 i vzdálený přístup k výpočetnímu výkonu.
+
+V listopadu 2026 se téma zostřilo: správní rada Nvidie 23. listopadu vrátila Jensena Huanga do čela firmy, zřídila výbor pro národní bezpečnost a exportní kontrolu a začala hledat ředitele pro compliance.
+
+Klíčovými aktéry jsou Nvidia a její vedení, ministerstvo obchodu s úřadem BIS, výbory Sněmovny reprezentantů a Senátu a odborníci z think-tanků, kteří prosazují přísnější vymáhání.
+
+## Vývoj
+
+- 2026-11-30 · [[2026-11-30#Nvidia vytváří nové funkce pro dohled nad vývozem čipů, před Kongresem se objeví Huang|Nvidia zřizuje funkce pro dohled nad vývozem]]

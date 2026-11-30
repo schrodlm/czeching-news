@@ -1,0 +1,14 @@
+---
+title: "Vláda Andreje Babiše"
+lang: cs
+description: "Dění kolem vlády premiéra Andreje Babiše (ANO), jejích ministrů a sporů s prezidentem."
+tags: [prehled-tema]
+---
+
+Vláda Andreje Babiše vznikla po sněmovních volbách a tvoří ji hnutí ANO, SPD a Motoristé. Premiérem je Andrej Babiš, předsedou SPD Tomio Okamura a ministrem obrany Jaromír Zůna, nominant SPD.
+
+Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi vládou a dalšími institucemi, zejména prezidentem Petrem Pavlem. Častým předmětem sporů jsou obranné výdaje, postoj k Ukrajině a obsazování vedoucích postů.
+
+## Vývoj
+
+- 2026-11-30 · [[2026-11-30#Prezident Pavel označil práci ministra obrany Zůny za destruktivní|Pavel kritizuje ministra obrany Zůnu]]
