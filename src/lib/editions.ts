@@ -103,23 +103,6 @@ export const storiesCount = (n: number) => plural(n, 'zpráva', 'zprávy', 'zpr�
 // ---------------------------------------------------------------- times
 
 /**
- * A moment as Prague's wall clock shows it: `25. 11. 2026 v 6:02`. The build runs on a server in
- * whatever zone; the readers are in Prague.
- */
-export function pragueTime(moment: Date): string {
-  const f = new Intl.DateTimeFormat('cs-CZ', {
-    timeZone: 'Europe/Prague',
-    day: 'numeric',
-    month: 'numeric',
-    year: 'numeric',
-    hour: 'numeric',
-    minute: '2-digit',
-  }).formatToParts(moment);
-  const get = (type: string) => f.find((p) => p.type === type)?.value ?? '';
-  return `${get('day')}. ${get('month')}. ${get('year')} v ${get('hour')}:${get('minute')}`;
-}
-
-/**
  * When an edition comes out: 6:00 in Prague on its date, whether winter or summer time. The feed
  * dates its items with this.
  */
