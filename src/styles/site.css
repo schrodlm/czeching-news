@@ -24,7 +24,6 @@ p { margin: 0 0 .9em; }
 .skip:focus { left: 16px; top: 8px; background: var(--paper); padding: 8px 12px; z-index: 9; }
 
 .braille { font-family: 'Garden Braille'; font-size: 16px; line-height: 1; letter-spacing: 0; white-space: pre; user-select: none; -webkit-user-select: none; }
-.strip { overflow: hidden; max-width: 100%; }
 
 /* Masthead, column and footer share one measure: the reading column's. */
 .frame { max-width: calc(var(--col) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
@@ -61,10 +60,7 @@ h1 { font-size: 30px; letter-spacing: -.015em; }
 /* section heading: label then a rule running to the edge */
 .sec-head { display: flex; align-items: center; gap: 12px; margin: 0 0 4px; }
 .sec-head h2 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
-.sec-head h2 .no { color: var(--canopy); margin-right: .4em; }
 .sec-head::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
-.sec-head .count { order: 3; font: 400 13px/1 var(--mono); color: var(--muted); white-space: nowrap; }
-.divider { color: var(--fern); opacity: .45; margin: 0 0 18px; }
 
 /* Dnes v kostce */
 .kostce { margin: 30px 0 0; padding: 18px 20px 8px; background: var(--paper); border: 1px solid var(--rule); }
@@ -175,7 +171,6 @@ figcaption .credit { color: var(--bark); }
   .ed-nav .next { text-align: left; }
   .foot-body { flex-direction: column; gap: 16px; }
   .foot-map { font-size: 10px; }
-  .divider { font-size: 12px; }
 }
 
 /* ---- added with the pages, beyond the draft ---- */

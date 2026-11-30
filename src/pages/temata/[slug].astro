@@ -38,7 +38,7 @@ const { Content } = await render(topic);
   {
     stories.length > 0 && (
       <section class="section" aria-labelledby="zpravy-k-tematu">
-        <SecHead id="zpravy-k-tematu" no="#" name="Zprávy k tématu" count={storiesCount(stories.length)} />
+        <SecHead id="zpravy-k-tematu" name="Zprávy k tématu" />
         <Ledger
           head={false}
           rows={stories.map(({ edition, story }) => ({

@@ -2,14 +2,12 @@
 // The front page: "Co se stalo včera", the newest edition at a glance (its kostce and a link into
 // it), then the archive of all editions by month. With no edition yet, a note. The headlines
 // themselves are listed once, in the edition.
-import Braille from '../components/Braille.astro';
 import Kostce from '../components/Kostce.astro';
 import Ledger from '../components/Ledger.astro';
 import SecHead from '../components/SecHead.astro';
 import Page from '../layouts/Page.astro';
-import { ART } from '../lib/art';
 import { editions } from '../lib/catalog';
-import { byMonth, dayBefore, fromWeekday, longDate, plural, shortDate } from '../lib/editions';
+import { byMonth, dayBefore, fromWeekday, longDate, shortDate } from '../lib/editions';
 import { editionPath, link } from '../lib/site';
 
 const all = await editions();
@@ -45,8 +43,7 @@ const months = byMonth(all, (edition) => edition.date);
   {
     all.length > 0 && (
       <section class="section" id="archiv" aria-labelledby="archiv-h">
-        <SecHead id="archiv-h" no="≡" name="Archiv" count={plural(all.length, 'vydání', 'vydání', 'vydání')} />
-        <div class="strip divider"><Braille rows={ART.wave} /></div>
+        <SecHead id="archiv-h" name="Archiv" />
         {months.map(({ month, items }) => (
           <>
             <h3 class="ledger-month">{month}</h3>
