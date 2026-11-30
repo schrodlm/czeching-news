@@ -86,5 +86,6 @@ describe('the sample content', () => {
   test('turns each topic\'s Vývoj into a ledger', () => {
     const { html } = page('temata/Válka na Ukrajině.md');
     expect([...html.matchAll(/<span class="dt">([^<]+)<\/span>/g)].map((match) => match[1])).toEqual(['22. 11.', '23. 11.', '25. 11.']);
+    expect(html).not.toContain('class="no"');
   });
 });
