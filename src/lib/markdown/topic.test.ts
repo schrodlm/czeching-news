@@ -22,9 +22,9 @@ describe('a topic', () => {
         '<h2 id="vývoj">Vývoj</h2>\n' +
         '<ol class="ledger">\n' +
         '<li><a href="/czeching-news/vydani/2026-11-22/#jednání-se-obnovila"><span class="dt">22. 11.</span><span class="dy">ne</span>' +
-        '<span class="d">Jednání se po týdnu obnovila.</span><span class="no">č. 1</span></a></li>\n' +
+        '<span class="d">Jednání se po týdnu obnovila.</span></a></li>\n' +
         '<li><a href="/czeching-news/vydani/2026-11-23/"><span class="dt">23. 11.</span><span class="dy">po</span>' +
-        '<span class="d">vydání č. 2</span><span class="no">č. 2</span></a></li>\n' +
+        '<span class="d">vydání č. 2</span></a></li>\n' +
         '<li>2026-11-30 · Ještě nevyšlo</li>\n' +
         '</ol>\n',
     );
