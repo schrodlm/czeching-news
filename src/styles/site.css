@@ -32,6 +32,9 @@ p { margin: 0 0 .9em; }
 .mast { padding-top: 22px; }
 .mast-line { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .7em; row-gap: 2px;
   font: 400 14px/1.5 var(--mono); color: var(--muted); margin: 0; }
+.away { margin: 0 0 6px; font: 400 13px/1.5 var(--mono); }
+.away a { display: inline-block; padding: 6px 0; color: var(--muted); text-decoration: none; }
+.away a:hover, .away a:focus-visible { color: var(--river); text-decoration: underline; }
 .brand { font: 600 22px/1.2 var(--mono); color: var(--ink); text-decoration: none; letter-spacing: -.01em; }
 .brand:hover { color: var(--canopy); }
 .brand b { color: var(--canopy); font-weight: 600; }
