@@ -3,7 +3,7 @@
 // editions link to it.
 import Page from '../../layouts/Page.astro';
 import { editions, storiesByTopic, topics } from '../../lib/catalog';
-import { plural, storiesCount } from '../../lib/editions';
+import { storiesCount } from '../../lib/editions';
 import { link, topicPath } from '../../lib/site';
 
 const all = await topics();
@@ -13,7 +13,7 @@ const stories = storiesByTopic(await editions());
 <Page title="Témata" section="Témata" description="Témata, která se táhnou několika vydáními, s odkazy na všechny jejich zprávy.">
   <header class="page-head">
     <h1>Témata</h1>
-    <p class="meta">{plural(all.length, 'téma', 'témata', 'témat')}<span class="sep">·</span>příběhy, které se táhnou několika vydáními</p>
+    <p class="meta">příběhy, které se táhnou několika vydáními</p>
   </header>
   {
     all.length === 0 ? (
