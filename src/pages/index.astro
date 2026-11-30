@@ -7,7 +7,7 @@ import Ledger from '../components/Ledger.astro';
 import SecHead from '../components/SecHead.astro';
 import Page from '../layouts/Page.astro';
 import { editions } from '../lib/catalog';
-import { byMonth, dayBefore, fromWeekday, longDate, shortDate } from '../lib/editions';
+import { byMonth, dayBefore, longDate } from '../lib/editions';
 import { editionPath, link } from '../lib/site';
 
 const all = await editions();
@@ -24,11 +24,8 @@ const months = byMonth(all, (edition) => edition.date);
       <>
         <header class="page-head">
           <h1>Co se stalo včera</h1>
-          {/* "úterý 24. listopadu 2026 · vydání č. 4 ze středy 25. 11. · 31 min čtení": the news day first. */}
-          <p class="meta">
-            {longDate(dayBefore(today.date))}<span class="sep">·</span>vydání č. {today.no} {fromWeekday(today.date)}{' '}
-            {shortDate(today.date)}<span class="sep">·</span>{today.data.minutes} min čtení
-          </p>
+          {/* "úterý 24. listopadu 2026": the day the news is from. */}
+          <p class="meta">{longDate(dayBefore(today.date))}</p>
         </header>
         <Kostce items={today.data.kostce} edition={today.date} />
         <a class="cta" href={link(editionPath(today.date))}>Číst celé vydání →</a>
