@@ -78,16 +78,8 @@ h1 { font-size: 30px; letter-spacing: -.015em; }
 .kostce li { display: grid; grid-template-columns: 2.6em 1fr; gap: 0 8px; padding: 4px 0 8px; }
 .kostce .ref { font: 600 14px/1.85 var(--mono); color: var(--canopy); text-decoration: none; padding-top: 1px; }
 
-/* numbered wire entries (front page list) */
-.wire { list-style: none; margin: 0 0 28px; padding: 0; }
-.wire li { border-bottom: 1px dashed var(--rule); }
-.wire a { display: grid; grid-template-columns: 2.4em 1fr auto; gap: 0 12px; align-items: baseline;
-  padding: 11px 0; color: var(--ink); text-decoration: none; }
-.wire a:hover .t { color: var(--river); text-decoration: underline; text-underline-offset: 3px; }
-.wire .n { font: 600 15px/1 var(--mono); color: var(--canopy); }
-.wire .t { font: 500 18px/1.4 var(--serif); }
-.wire .min { font: 400 13px/1 var(--mono); color: var(--muted); white-space: nowrap; }
-.cta { font: 600 15px/1 var(--mono); display: inline-block; padding: 12px 0; }
+/* the way from the front page into the edition */
+.cta { font: 600 15px/1 var(--mono); display: inline-block; margin-top: 10px; padding: 12px 0; }
 
 /* archive ledger */
 .ledger-month { font: 600 13px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--earth);
@@ -191,9 +183,6 @@ figcaption .credit { color: var(--bark); }
   h1 { font-size: 24px; }
   .story h3 { font-size: 20px; }
   .kostce { padding: 14px 14px 6px; }
-  .wire a { grid-template-columns: 2.2em 1fr; }
-  .wire .min { grid-column: 2; padding-top: 4px; }
-  .wire .t { font-size: 17px; }
   .ledger-head { display: none; }
   .ledger a { grid-template-columns: auto auto 1fr; padding: 10px 8px; }
   .ledger .no { text-align: right; }
@@ -209,9 +198,6 @@ figcaption .credit { color: var(--bark); }
 }
 
 /* ---- added with the pages, beyond the draft ---- */
-/* "Všech 11 zpráv vydání" over the front page's lists (an inline style in the draft). */
-.lbl.list-head { margin-bottom: 14px; }
-
 /* The topic list: the name, its story count, the description under them. */
 .topics { list-style: none; margin: 30px 0 0; padding: 0; border-top: 1px solid var(--rule); }
 .topics a { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: baseline;
