@@ -97,9 +97,10 @@ h1 { font-size: 30px; letter-spacing: -.015em; }
 /* A wikilink lands on the heading; the margin keeps the story's number above it in view. */
 .story h3 { scroll-margin-top: 56px; font-size: 22px; line-height: 1.35; letter-spacing: -.01em; margin: 0 0 14px; }
 .tldr { padding: 0 0 0 14px; border-left: 2px solid var(--canopy); font-style: italic; color: var(--ink); margin: 0 0 18px; }
-.tldr .lbl { font-style: normal; display: block; color: var(--canopy); }
+/* The green rule already marks the line; its label stays for screen readers only. */
+.tldr .lbl { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .story h4.lbl { display: block; margin: 20px 0 4px; }
-.story h4.lbl::before { content: "── "; color: var(--pebble); letter-spacing: -.08em; }
 
 /* Protiargumenty: other side of the wire */
 .counter { margin: 22px 0 0; padding: 14px 18px 6px; background: var(--sage); border-left: 3px solid var(--lagoon); }
