@@ -10,7 +10,7 @@
   --orchid: #8a4f98; --lagoon: #2a7099; --pebble: #8c7c66; --wing: #9db4bf;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
   --serif: 'Literata', Georgia, serif;
-  --frame: 1040px; --col: 760px; --gutter: 24px;
+  --col: 760px; --gutter: 24px;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
@@ -26,7 +26,8 @@ p { margin: 0 0 .9em; }
 .braille { font-family: 'Garden Braille'; font-size: 16px; line-height: 1; letter-spacing: 0; white-space: pre; user-select: none; -webkit-user-select: none; }
 .strip { overflow: hidden; max-width: 100%; }
 
-.frame { max-width: calc(var(--frame) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+/* Masthead, column and footer share one measure: the reading column's. */
+.frame { max-width: calc(var(--col) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 
 /* masthead: one wire line */
 .mast { padding-top: 22px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
@@ -46,9 +47,8 @@ p { margin: 0 0 .9em; }
 .nav a:hover { color: var(--river); }
 .nav a[aria-current] { color: var(--canopy); font-weight: 600; }
 
-/* the page's one column, at the reading measure */
+/* the page's one column */
 main.frame { padding-block: 34px 48px; }
-main.frame > * { max-width: var(--col); }
 
 /* small mono labels */
 .lbl { display: inline-block; font: 600 12px/1.4 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--earth); }
