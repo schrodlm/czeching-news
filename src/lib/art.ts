@@ -1,7 +1,6 @@
-// The braille drawings of draft B (Dálnopis): the small wave under each section heading, the map
-// of Czechia in the footer and the radio mast beside the front page. Each is a set of dots packed
-// into braille cells of 2 × 4 dots and set in Garden Braille (src/styles/fonts.css), whose dots
-// sit on one even grid.
+// The braille drawings of draft B (Dálnopis): the small wave under each section heading and the
+// map of Czechia in the footer. Each is a set of dots packed into braille cells of 2 × 4 dots and
+// set in Garden Braille (src/styles/fonts.css), whose dots sit on one even grid.
 // Ported from the draft's art.py; art.test.ts checks every drawing against its output.
 
 type Dots = Set<string>;
@@ -104,44 +103,10 @@ export function czechia(w = 64, h = 36): string[] {
   return braille(dots, w, h);
 }
 
-/** A radio mast on a hill, sending arcs to both sides. */
-export function mast(w = 48, h = 44): string[] {
-  const dots: Dots = new Set();
-  const cx = 24;
-  const top = 6;
-  const base = h - 4;
-  line(dots, cx, top, cx - 5, base);
-  line(dots, cx, top, cx + 5, base);
-  const ys: number[] = [];
-  for (let y = top + 6; y <= base; y += 6) ys.push(y);
-  const half = (y: number) => (5 * (y - top)) / (base - top);
-  for (const y of ys) line(dots, round(cx - half(y)), y, round(cx + half(y)), y);
-  for (let i = 0; i + 1 < ys.length; i++) {
-    const a = ys[i]!;
-    const b = ys[i + 1]!;
-    line(dots, round(cx - half(a)), a, round(cx + half(b)), b);
-  }
-  for (let dy = 1; dy < 4; dy++) dots.add(key(cx, top - dy));
-  for (const r of [5, 10, 15, 20]) {
-    for (let a = -45; a < 46; a += 4) {
-      const t = (a * Math.PI) / 180;
-      for (const sgn of [1, -1]) dots.add(key(round(cx + sgn * r * Math.cos(t)), round(top - 2 - r * Math.sin(t) * 0.8)));
-    }
-  }
-  for (let x = 0; x < w; x++) {
-    // a gentle hill
-    const y = round(h - 1 - 3 * Math.exp(-(((x - cx) / 14) ** 2)));
-    if (x % 2 === 0 || Math.abs(x - cx) < 8) dots.add(key(x, y));
-  }
-  return braille(dots, w, h);
-}
-
 /** The drawings at the sizes draft B uses them, as rows of braille text. */
 export const ART = {
   /** Under every section heading (`.strip.divider`). */
   wave: smallWave(48, 4),
   /** In the footer, beside the colophon. */
   map: czechia(64, 36),
-  /** Beside the front page's column, on wide screens. */
-  mast: mast(48, 44),
 } as const;
