@@ -12,3 +12,5 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 ## Vývoj
 
 - 2026-11-30 · [[2026-11-30#Prezident Pavel označil práci ministra obrany Zůny za destruktivní|Pavel kritizuje ministra obrany Zůnu]]
+- 2026-12-01 · [[2026-12-01#Prezident Pavel označil práci ministra obrany Zůny za destruktivní, premiér trvá na cestě šéfa armády na Ukrajinu|Babiš trvá na cestě šéfa armády na Ukrajinu]]
+- 2026-12-01 · [[2026-12-01#Vláda zvýšila kvóty pro zahraniční pracovníky, ministři SPD hlasovali proti|Vláda zvýšila kvóty pro zahraniční pracovníky, SPD byla proti]]

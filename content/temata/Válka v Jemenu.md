@@ -14,3 +14,4 @@ Do konfliktu se zapojují i další státy. Pákistán a Turecko, spojenci Rijá
 ## Vývoj
 
 - 2026-11-30 · [[2026-11-30#Pákistán poslal vojáky do Saúdské Arábie, aby pomohli bránit království před húsíi|Pákistán vyslal vojáky bránit Saúdskou Arábii]]
+- 2026-12-01 · [[2026-12-01#Húsíové zasáhli dronem saúdský plynový závod, boje v Jemenu vyhnaly z domovů přes 370 tisíc lidí|Húsíský dron zapálil saúdský plynový závod]]

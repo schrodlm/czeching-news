@@ -14,3 +14,4 @@ Téma sleduje, kdy se služby vrátí do provozu, co vyšetřování zjistí a z
 ## Vývoj
 
 - 2026-11-30 · [[2026-11-30#Po pokusu o kyberútok zůstávají Portál občana, Portál veřejné správy a eDoklady nedostupné|Tři státní služby zůstávají vypnuté]]
+- 2026-12-01 · [[2026-12-01#Portál občana a eDoklady po kybernetickém útoku zůstávají nedostupné|Portál občana a eDoklady zůstávají nedostupné]]
