@@ -14,3 +14,5 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 - 2026-11-30 · [[2026-11-30#Prezident Pavel označil práci ministra obrany Zůny za destruktivní|Pavel kritizuje ministra obrany Zůnu]]
 - 2026-12-01 · [[2026-12-01#Prezident Pavel označil práci ministra obrany Zůny za destruktivní, premiér trvá na cestě šéfa armády na Ukrajinu|Babiš trvá na cestě šéfa armády na Ukrajinu]]
 - 2026-12-01 · [[2026-12-01#Vláda zvýšila kvóty pro zahraniční pracovníky, ministři SPD hlasovali proti|Vláda zvýšila kvóty pro zahraniční pracovníky, SPD byla proti]]
+- 2026-12-02 · [[2026-12-02#Senátoři podali Ústavnímu soudu návrh na zrušení novely stavebního zákona|Senátoři napadli novelu stavebního zákona u Ústavního soudu]]
+- 2026-12-02 · [[2026-12-02#Evropská komise uvolnila Agrofertu dotace za 77 milionů korun|Komise uvolnila Agrofertu dotace]]

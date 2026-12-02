@@ -14,3 +14,4 @@ Klíčovými aktéry jsou Nvidia a její vedení, ministerstvo obchodu s úřade
 ## Vývoj
 
 - 2026-11-30 · [[2026-11-30#Nvidia vytváří nové funkce pro dohled nad vývozem čipů, před Kongresem se objeví Huang|Nvidia zřizuje funkce pro dohled nad vývozem]]
+- 2026-12-02 · [[2026-12-02#Šéf Nvidie před Kongresem odmítl spojení s čínskou špionáží, Trump jen naznačil možný prodej čipů do Číny|Huang před Kongresem popřel vědomou spolupráci s čínskou agentkou]]
