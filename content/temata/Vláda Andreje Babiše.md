@@ -16,3 +16,4 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 - 2026-12-01 · [[2026-12-01#Vláda zvýšila kvóty pro zahraniční pracovníky, ministři SPD hlasovali proti|Vláda zvýšila kvóty pro zahraniční pracovníky, SPD byla proti]]
 - 2026-12-02 · [[2026-12-02#Senátoři podali Ústavnímu soudu návrh na zrušení novely stavebního zákona|Senátoři napadli novelu stavebního zákona u Ústavního soudu]]
 - 2026-12-02 · [[2026-12-02#Evropská komise uvolnila Agrofertu dotace za 77 milionů korun|Komise uvolnila Agrofertu dotace]]
+- 2026-12-03 · [[2026-12-03#Sněmovna schválila státní rozpočet na rok 2027 se schodkem 386 miliard|Sněmovna schválila rozpočet na rok 2027]]

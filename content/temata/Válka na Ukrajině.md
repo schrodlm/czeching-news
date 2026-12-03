@@ -15,3 +15,5 @@ Souběžně se vedou pokusy o mírová jednání. Rusko západní pomoc kritizu
 
 - 2026-11-26 · [[2026-11-26#Summit EU v Bruselu se přel o rozpočet na roky 2028–2034 a o novou půjčku Ukrajině|EU jedná o půjčce Ukrajině na rok 2027]]
 - 2026-11-30 · [[2026-11-30#Prezident Pavel označil práci ministra obrany Zůny za destruktivní|Pavel kritizuje ministra obrany Zůnu a odmítá ústupky Rusku v Donbasu]]
+- 2026-12-03 · [[2026-12-03#Ruské útoky ve středu zabily podle ukrajinských úřadů 24 civilistů|Ruské útoky zabily podle Kyjeva 24 civilistů]]
+- 2026-12-03 · [[2026-12-03#Ministři NATO v Bruselu řešili sestřelování ruských raket nad Ukrajinou, spojenci se neshodli|Ministři NATO se neshodli na sestřelování raket nad Ukrajinou]]
