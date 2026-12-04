@@ -16,3 +16,4 @@ Otázkou zůstává, jak dlouho nové standardy vydrží a jak rychle půjdou vy
 - 2026-12-01 · [[2026-12-01#Anthropic představil kvantový útok na část moderního šifrování, standardy podle expertů neohrožuje|Anthropic popsal kvantový útok na část šifrování]]
 - 2026-12-03 · [[2026-12-03#Přední firmy s umělou inteligencí vyzvaly k rychlému přechodu na šifrování odolné vůči kvantovým počítačům|Osm firem podpořilo rychlý přechod na postkvantové šifrování]]
 - 2026-12-03 · [[2026-12-03#Anthropic tvrdí, že jeho modely pomohly s kvantovým útokem na nové šifry, v praxi je ale nepoužitelný|Kryptografové hodnotí útok jako nepraktický]]
+- 2026-12-04 · [[2026-12-04#Nové práce o AI a kryptografii vyvolaly zprávy o prolomení šifer, úřady mluví o postupném přechodu|NCSC potvrdilo nový objev, Cloudflare urychluje přechod]]

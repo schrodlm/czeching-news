@@ -15,3 +15,4 @@ Téma sleduje stav armády, plnění cílů NATO, výdaje na obranu a vztahy mez
 
 - 2026-11-30 · [[2026-11-30#Prezident Pavel označil práci ministra obrany Zůny za destruktivní|Pavel označil práci ministra Zůny za destruktivní]]
 - 2026-12-01 · [[2026-12-01#Prezident Pavel označil práci ministra obrany Zůny za destruktivní, premiér trvá na cestě šéfa armády na Ukrajinu|Babiš trvá na cestě šéfa armády na Ukrajinu]]
+- 2026-12-04 · [[2026-12-04#Prezident Pavel je zklamaný z ministra obrany Zůny, s Babišem to řeší v pátek|Pavel je zklamaný z ministra Zůny]]

@@ -16,3 +16,5 @@ Odborníci se přou, jak velkou změnu to znamená. Část z nich upozorňuje, 
 - 2026-11-26 · [[2026-11-26#Microsoft jmenoval čínské a severokorejské skupiny, které útočí nástrojem s AI agenty ARTEX|Microsoft popsal útoky nástrojem ARTEX]]
 - 2026-12-01 · [[2026-12-01#Kanada i Británie hlásí kybernetické útoky, které podle nich využívaly umělou inteligenci|Kanada a Británie hlásí útoky s pomocí AI]]
 - 2026-12-02 · [[2026-12-02#CISA varuje před útoky s nástroji řízenými umělou inteligencí, zasaženy byly i vlády|CISA varuje před útoky s nástroji řízenými AI]]
+- 2026-12-04 · [[2026-12-04#Perplexity tvrdí, že dva týdny odrážela útočníka řízeného umělou inteligencí|Perplexity popsala odražený útok AI agenta]]
+- 2026-12-04 · [[2026-12-04#Americký úřad CISA varuje před útoky vedenými AI nástroji, Microsoft popsal průnik do poskytovatele internetu za 13 minut|Microsoft popsal průnik za 13 minut]]
