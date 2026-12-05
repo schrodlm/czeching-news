@@ -14,3 +14,4 @@ Hlavními aktéry jsou íránské vedení a Íránské revoluční gardy (IRGC)
 ## Vývoj
 
 - 2026-11-26 · [[2026-11-26#Íránské drony v Kuvajtu zabily dva italské techniky, Írán tvrdí, že u Hormuzu hoří tankery|Íránské drony zabily v Kuvajtu dva Italy]]
+- 2026-12-05 · [[2026-12-05#U Hormuzského průlivu spadl americký stíhač F-16, pilota zachránili|U Hormuzu spadl americký F-16, pilota zachránili]]

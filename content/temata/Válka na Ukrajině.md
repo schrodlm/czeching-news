@@ -18,3 +18,4 @@ Souběžně se vedou pokusy o mírová jednání. Rusko západní pomoc kritizu
 - 2026-12-03 · [[2026-12-03#Ruské útoky ve středu zabily podle ukrajinských úřadů 24 civilistů|Ruské útoky zabily podle Kyjeva 24 civilistů]]
 - 2026-12-03 · [[2026-12-03#Ministři NATO v Bruselu řešili sestřelování ruských raket nad Ukrajinou, spojenci se neshodli|Ministři NATO se neshodli na sestřelování raket nad Ukrajinou]]
 - 2026-12-04 · [[2026-12-04#Ruský útok zasáhl obchodní centrum v Kyjevě, zemřeli čtyři lidé|Ruský útok zasáhl obchodní centrum v Kyjevě]]
+- 2026-12-05 · [[2026-12-05#V ruském jaderném centru v Sarovu zemřelo při výbuchu nejméně pět lidí|V ruském jaderném centru v Sarovu vybuchlo, zemřelo pět lidí]]
