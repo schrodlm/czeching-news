@@ -19,3 +19,5 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 - 2026-12-03 · [[2026-12-03#Sněmovna schválila státní rozpočet na rok 2027 se schodkem 386 miliard|Sněmovna schválila rozpočet na rok 2027]]
 - 2026-12-04 · [[2026-12-04#Prezident Pavel je zklamaný z ministra obrany Zůny, s Babišem to řeší v pátek|Pavel je zklamaný z ministra Zůny]]
 - 2026-12-05 · [[2026-12-05#Pavel a Babiš jednali o armádě, prezident nebude žádat odvolání ministra Zůny|Pavel s Babišem jednali o armádě, odvolání Zůny nežádá]]
+- 2026-12-06 · [[2026-12-06#Fond audiovize zastavil příjem žádostí o filmové pobídky, ministr a ředitelka se přou o pokyn|Spor ministra kultury s fondem o filmové pobídky]]
+- 2026-12-06 · [[2026-12-06#S vládou je podle průzkumu STEM spokojena jen čtvrtina lidí|STEM, s vládou je spokojena čtvrtina lidí]]

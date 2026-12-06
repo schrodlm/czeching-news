@@ -18,3 +18,4 @@ Otázkou zůstává, jak dlouho nové standardy vydrží a jak rychle půjdou vy
 - 2026-12-03 · [[2026-12-03#Anthropic tvrdí, že jeho modely pomohly s kvantovým útokem na nové šifry, v praxi je ale nepoužitelný|Kryptografové hodnotí útok jako nepraktický]]
 - 2026-12-04 · [[2026-12-04#Nové práce o AI a kryptografii vyvolaly zprávy o prolomení šifer, úřady mluví o postupném přechodu|NCSC potvrdilo nový objev, Cloudflare urychluje přechod]]
 - 2026-12-05 · [[2026-12-05#Chrome přestane od března 2027 věřit certifikátům s klíči P-256, důvod zůstává neoficiální|Chrome vyřadí certifikáty s klíči P-256]]
+- 2026-12-06 · [[2026-12-06#OpenAI a Anthropic oznámily, že jejich modely našly slabiny v části kryptografie chránící internet|OpenAI a Anthropic našly slabiny v části šifrování]]

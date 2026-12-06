@@ -14,3 +14,4 @@ Pokud kandidát vládu nesestaví, může prezident pověřit jiného, poté maj
 ## Vývoj
 
 - 2026-12-02 · [[2026-12-02#Izraelský blok kolem Eisenkota se dohodl s Bennettem, většinu v parlamentu ale stále nemá|Eisenkot uzavřel dohodu s Bennettem, většinu stále nemá]]
+- 2026-12-06 · [[2026-12-06#Eisenkotovi o půlnoci vyprší mandát k sestavení izraelské vlády, většinu zatím nemá|Eisenkotovi vyprší mandát, většinu nemá]]

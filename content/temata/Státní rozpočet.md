@@ -15,3 +15,4 @@ Spory se vedou také o jednotlivé položky, například o přesun peněz z v
 
 - 2026-11-26 · [[2026-11-26#Poslanci podali k rozpočtu na rok 2027 téměř 150 návrhů za více než 380 miliard|Druhé čtení rozpočtu na rok 2027]]
 - 2026-12-03 · [[2026-12-03#Sněmovna schválila státní rozpočet na rok 2027 se schodkem 386 miliard|Sněmovna schválila rozpočet na rok 2027]]
+- 2026-12-06 · [[2026-12-06#Fond audiovize zastavil příjem žádostí o filmové pobídky, ministr a ředitelka se přou o pokyn|Rozpočet fondu audiovize bez výhledu, příjem žádostí zastaven]]
