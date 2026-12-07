@@ -14,3 +14,4 @@ Téma sleduje stav obyvatel, zdravotnické zařízení a vývoj dodávek pomoci.
 ## Vývoj
 
 - 2026-12-03 · [[2026-12-03#Zimní bouře zatopila v Gaze nejméně 20 000 stanů, humanitární organizace i Izrael si předhazují vinu|Bouře zatopila nejméně 20 000 stanů]]
+- 2026-12-07 · [[2026-12-07#Izrael oznámil zabití velitele vojenského křídla Hamasu při útoku v Gaze|Izrael oznámil zabití velitele vojenského křídla Hamasu]]

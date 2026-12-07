@@ -21,3 +21,5 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 - 2026-12-05 · [[2026-12-05#Pavel a Babiš jednali o armádě, prezident nebude žádat odvolání ministra Zůny|Pavel s Babišem jednali o armádě, odvolání Zůny nežádá]]
 - 2026-12-06 · [[2026-12-06#Fond audiovize zastavil příjem žádostí o filmové pobídky, ministr a ředitelka se přou o pokyn|Spor ministra kultury s fondem o filmové pobídky]]
 - 2026-12-06 · [[2026-12-06#S vládou je podle průzkumu STEM spokojena jen čtvrtina lidí|STEM, s vládou je spokojena čtvrtina lidí]]
+- 2026-12-07 · [[2026-12-07#Schillerová chce balíček na snížení schodku o sto miliard, šéf rozpočtové rady mu nevěří|Schillerová chce konsolidační balíček za sto miliard]]
+- 2026-12-07 · [[2026-12-07#Vojtěch chce, aby obce mohly omezit noční prodej alkoholu, a zvažuje zákaz kratomu|Vojtěch chce noční omezení prodeje alkoholu]]

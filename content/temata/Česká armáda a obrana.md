@@ -17,3 +17,4 @@ Téma sleduje stav armády, plnění cílů NATO, výdaje na obranu a vztahy mez
 - 2026-12-01 · [[2026-12-01#Prezident Pavel označil práci ministra obrany Zůny za destruktivní, premiér trvá na cestě šéfa armády na Ukrajinu|Babiš trvá na cestě šéfa armády na Ukrajinu]]
 - 2026-12-04 · [[2026-12-04#Prezident Pavel je zklamaný z ministra obrany Zůny, s Babišem to řeší v pátek|Pavel je zklamaný z ministra Zůny]]
 - 2026-12-05 · [[2026-12-05#Pavel a Babiš jednali o armádě, prezident nebude žádat odvolání ministra Zůny|Pavel s Babišem jednali o armádě, odvolání Zůny nežádá]]
+- 2026-12-07 · [[2026-12-07#Vojenská policie stíhá dva desátníky ze Žatce za šikanu nováčka|Vojenská policie stíhá dva desátníky ze Žatce za šikanu]]
