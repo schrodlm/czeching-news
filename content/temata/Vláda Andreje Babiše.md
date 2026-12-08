@@ -23,3 +23,6 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 - 2026-12-06 · [[2026-12-06#S vládou je podle průzkumu STEM spokojena jen čtvrtina lidí|STEM, s vládou je spokojena čtvrtina lidí]]
 - 2026-12-07 · [[2026-12-07#Schillerová chce balíček na snížení schodku o sto miliard, šéf rozpočtové rady mu nevěří|Schillerová chce konsolidační balíček za sto miliard]]
 - 2026-12-07 · [[2026-12-07#Vojtěch chce, aby obce mohly omezit noční prodej alkoholu, a zvažuje zákaz kratomu|Vojtěch chce noční omezení prodeje alkoholu]]
+- 2026-12-08 · [[2026-12-08#Schillerová říká, že balíček úspor může přinést přes 100 miliard, koalice bude řešit sektorové daně|Schillerová: balíček úspor přes 100 miliard, řeší se sektorové daně]]
+- 2026-12-08 · [[2026-12-08#Ministr kultury odvolal historika Stehlíka z čela Památníku Lidice|Klempíř odvolal Stehlíka z čela Památníku Lidice]]
+- 2026-12-08 · [[2026-12-08#Štrasburský soud odmítl žádost Česka o nové projednání případů smrti Stanislava Tomáše a útoku v Sokolově|Štrasburk odmítl žádost vlády o nové projednání případů Tomáše a Sokolova]]

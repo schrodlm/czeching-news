@@ -17,3 +17,4 @@ Spory se vedou také o jednotlivé položky, například o přesun peněz z v
 - 2026-12-03 · [[2026-12-03#Sněmovna schválila státní rozpočet na rok 2027 se schodkem 386 miliard|Sněmovna schválila rozpočet na rok 2027]]
 - 2026-12-06 · [[2026-12-06#Fond audiovize zastavil příjem žádostí o filmové pobídky, ministr a ředitelka se přou o pokyn|Rozpočet fondu audiovize bez výhledu, příjem žádostí zastaven]]
 - 2026-12-07 · [[2026-12-07#Schillerová chce balíček na snížení schodku o sto miliard, šéf rozpočtové rady mu nevěří|Schillerová chce konsolidační balíček za sto miliard]]
+- 2026-12-08 · [[2026-12-08#Schillerová říká, že balíček úspor může přinést přes 100 miliard, koalice bude řešit sektorové daně|Schillerová: balíček úspor přes 100 miliard, řeší se sektorové daně]]
