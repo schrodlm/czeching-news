@@ -18,3 +18,4 @@ Odborníci se přou, jak velkou změnu to znamená. Část z nich upozorňuje, 
 - 2026-12-02 · [[2026-12-02#CISA varuje před útoky s nástroji řízenými umělou inteligencí, zasaženy byly i vlády|CISA varuje před útoky s nástroji řízenými AI]]
 - 2026-12-04 · [[2026-12-04#Perplexity tvrdí, že dva týdny odrážela útočníka řízeného umělou inteligencí|Perplexity popsala odražený útok AI agenta]]
 - 2026-12-04 · [[2026-12-04#Americký úřad CISA varuje před útoky vedenými AI nástroji, Microsoft popsal průnik do poskytovatele internetu za 13 minut|Microsoft popsal průnik za 13 minut]]
+- 2026-12-09 · [[2026-12-09#OpenAI a Searchlight Cyber nahlásily Microsoftu zranitelnost NemesIIS ve webovém serveru IIS|OpenAI a Searchlight nahlásily chybu NemesIIS]]

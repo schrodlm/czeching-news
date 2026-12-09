@@ -14,3 +14,4 @@ V prosinci 2026 Microsoft zveřejnil chybu CVE-2026-145693, kterou útočníci u
 ## Vývoj
 
 - 2026-12-08 · [[2026-12-08#Microsoft řeší zneužívanou chybu v Exchange Serveru, trvalá oprava zatím neexistuje|Microsoft řeší zneužívanou chybu v Exchange Serveru]]
+- 2026-12-09 · [[2026-12-09#Microsoft opravil v prosinci 1 329 zranitelností, dvě už útočníci zneužívají|Prosincové opravy Microsoftu, Exchange stále bez opravy]]
