@@ -27,3 +27,6 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 - 2026-12-08 · [[2026-12-08#Ministr kultury odvolal historika Stehlíka z čela Památníku Lidice|Klempíř odvolal Stehlíka z čela Památníku Lidice]]
 - 2026-12-08 · [[2026-12-08#Štrasburský soud odmítl žádost Česka o nové projednání případů smrti Stanislava Tomáše a útoku v Sokolově|Štrasburk odmítl žádost vlády o nové projednání případů Tomáše a Sokolova]]
 - 2026-12-09 · [[2026-12-09#Babiš vytkl ministru obrany Zůnovi cesty, ten odmítá rezignovat|Babiš vytkl Zůnovi cesty, ministr odmítá rezignovat]]
+- 2026-12-10 · [[2026-12-10#Sněmovna schválila nižší podporu v nezaměstnanosti, novela míří do Senátu|Sněmovna schválila nižší podporu v nezaměstnanosti]]
+- 2026-12-10 · [[2026-12-10#Sněmovna schválila Lepší penzijko, poplatky u penzijního spoření klesnou|Sněmovna schválila Lepší penzijko]]
+- 2026-12-10 · [[2026-12-10#Ministerstvo vnitra přestalo vydávat samostatné zprávy o extremismu|Vnitro přestalo vydávat zprávy o extremismu]]

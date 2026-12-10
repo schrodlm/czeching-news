@@ -14,3 +14,4 @@ Téma sleduje návrhy zákonů, výzvy firem a reakce zákonodárců i odborné 
 ## Vývoj
 
 - 2026-11-30 · [[2026-11-30#Anthropic odkládá nový model nejméně o šest týdnů a žádá Kongres o povinné testy špičkové AI|Anthropic žádá povinné testy špičkové AI]]
+- 2026-12-10 · [[2026-12-10#Senátor Hawley navrhl roční zákaz stavby datových center pro umělou inteligenci|Hawley navrhl roční zákaz stavby datových center]]

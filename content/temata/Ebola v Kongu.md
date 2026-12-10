@@ -15,3 +15,4 @@ Boj s nákazou komplikují ozbrojené střety v Ituri mezi konžskou armádou 
 
 - 2026-11-26 · [[2026-11-26#Ebola v Kongu má přes 12 000 potvrzených případů, boje v Ituri brzdí pomoc|Přes 12 000 potvrzených případů]]
 - 2026-12-07 · [[2026-12-07#Násilí v Kongu podle WHO téměř znemožňuje zvládnout ebolu, při útoku zahynuli dva řidiči|WHO: násilí téměř znemožňuje zvládnout ebolu]]
+- 2026-12-10 · [[2026-12-10#WHO žádá Radu bezpečnosti OSN o šestiměsíční příměří kvůli ebole v Kongu|WHO žádá o šestiměsíční příměří]]

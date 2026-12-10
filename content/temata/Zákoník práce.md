@@ -14,3 +14,4 @@ Součástí stejných změn je snížení podpor v nezaměstnanosti, kterým ch
 ## Vývoj
 
 - 2026-11-26 · [[2026-11-26#Vláda stahuje novou definici závislé práce a zmírňuje škrty v podporách v nezaměstnanosti|Vláda stáhla novou definici závislé práce]]
+- 2026-12-10 · [[2026-12-10#Sněmovna schválila nižší podporu v nezaměstnanosti, novela míří do Senátu|Sněmovna schválila nižší podporu v nezaměstnanosti]]

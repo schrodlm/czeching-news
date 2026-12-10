@@ -16,3 +16,4 @@ Téma sleduje legislativní postup, náklady pro státní rozpočet a spor o to,
 - 2026-11-30 · [[2026-11-30#Sněmovna v pátek nestihla projednat vyšší důchody, hrozí mimořádná schůze|Novela s vyššími důchody je ve skluzu]]
 - 2026-12-03 · [[2026-12-03#Sněmovna schválila státní rozpočet na rok 2027 se schodkem 386 miliard|Rozpočet přesunul část rezervy na důchody na jízdné]]
 - 2026-12-03 · [[2026-12-03#Sněmovna schválila důchodovou novelu a jednorázových 2 000 korun pro seniory|Sněmovna schválila novelu a 2 000 Kč pro seniory]]
+- 2026-12-10 · [[2026-12-10#Sněmovna schválila Lepší penzijko, poplatky u penzijního spoření klesnou|Sněmovna schválila Lepší penzijko]]
