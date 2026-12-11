@@ -15,3 +15,4 @@ Jednání komplikuje spor o financování Ukrajiny. Německo a Nizozemsko podm
 
 - 2026-11-26 · [[2026-11-26#Summit EU v Bruselu se přel o rozpočet na roky 2028–2034 a o novou půjčku Ukrajině|Summit EU se přel o rozpočet a o půjčku Ukrajině]]
 - 2026-12-01 · [[2026-12-01#Česko požádalo o druhé kolo evropských vojenských půjček SAFE, projekty mají hodnotu přes 56 miliard korun|Česko požádalo o druhé kolo půjček SAFE]]
+- 2026-12-11 · [[2026-12-11#Summit EU o rozpočtu se kvůli Španělsku odkládá na leden|Jednání o rozpočtu se kvůli Španělsku odkládá na leden]]

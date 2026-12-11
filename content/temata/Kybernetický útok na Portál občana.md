@@ -17,3 +17,4 @@ Téma sleduje, kdy se služby vrátí do provozu, co vyšetřování zjistí a z
 - 2026-12-01 · [[2026-12-01#Portál občana a eDoklady po kybernetickém útoku zůstávají nedostupné|Portál občana a eDoklady zůstávají nedostupné]]
 - 2026-12-02 · [[2026-12-02#Portál občana a eDoklady se po dvou dnech vracejí, úřad uvádí dvě příčiny útoku|Služby se vracejí, úřad uvádí dvě příčiny útoku]]
 - 2026-12-03 · [[2026-12-03#Portál občana napadli hackeři, útok podle ředitele DIA umožnila neaktualizovaná část webu|Útok umožnila neaktualizovaná část webu, služby se vracejí]]
+- 2026-12-11 · [[2026-12-11#Ministerstvo vnitra odpojilo systémy kvůli útoku, nefungují státní portály|Vnitro kvůli novému útoku odpojilo systémy, portály nefungují]]

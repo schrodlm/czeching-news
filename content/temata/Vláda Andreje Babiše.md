@@ -30,3 +30,5 @@ Téma sleduje rozhodnutí vlády, jejich dopady a spory uvnitř koalice i mezi v
 - 2026-12-10 · [[2026-12-10#Sněmovna schválila nižší podporu v nezaměstnanosti, novela míří do Senátu|Sněmovna schválila nižší podporu v nezaměstnanosti]]
 - 2026-12-10 · [[2026-12-10#Sněmovna schválila Lepší penzijko, poplatky u penzijního spoření klesnou|Sněmovna schválila Lepší penzijko]]
 - 2026-12-10 · [[2026-12-10#Ministerstvo vnitra přestalo vydávat samostatné zprávy o extremismu|Vnitro přestalo vydávat zprávy o extremismu]]
+- 2026-12-11 · [[2026-12-11#Ministerstvo zdravotnictví chce omezit počet porodnic, kraje se bouří proti číslu 27 ze 83|Kraje se bouří proti plánu zavřít 27 z 83 porodnic]]
+- 2026-12-11 · [[2026-12-11#Ministerstvo zdravotnictví navrhuje od roku 2028 sloučit pojišťovny ZPMV a VoZP|Ministerstvo navrhuje sloučit ZPMV a VoZP od roku 2028]]

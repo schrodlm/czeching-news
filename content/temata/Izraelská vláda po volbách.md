@@ -16,3 +16,4 @@ Pokud kandidát vládu nesestaví, může prezident pověřit jiného, poté maj
 - 2026-12-02 · [[2026-12-02#Izraelský blok kolem Eisenkota se dohodl s Bennettem, většinu v parlamentu ale stále nemá|Eisenkot uzavřel dohodu s Bennettem, většinu stále nemá]]
 - 2026-12-06 · [[2026-12-06#Eisenkotovi o půlnoci vyprší mandát k sestavení izraelské vlády, většinu zatím nemá|Eisenkotovi vyprší mandát, většinu nemá]]
 - 2026-12-07 · [[2026-12-07#Izrael oznámil zabití velitele vojenského křídla Hamasu při útoku v Gaze|Izrael zabil velitele Hamasu, analytici to spojují s jednáním o vládě]]
+- 2026-12-11 · [[2026-12-11#Izraelský parlament schválil vládu Gadiho Eisenkota, Netanjahu odchází do opozice|Knesset schválil vládu Eisenkota, Netanjahu v opozici]]

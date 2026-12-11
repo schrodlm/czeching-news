@@ -20,3 +20,5 @@ Souběžně se vedou pokusy o mírová jednání. Rusko západní pomoc kritizu
 - 2026-12-04 · [[2026-12-04#Ruský útok zasáhl obchodní centrum v Kyjevě, zemřeli čtyři lidé|Ruský útok zasáhl obchodní centrum v Kyjevě]]
 - 2026-12-05 · [[2026-12-05#V ruském jaderném centru v Sarovu zemřelo při výbuchu nejméně pět lidí|V ruském jaderném centru v Sarovu vybuchlo, zemřelo pět lidí]]
 - 2026-12-08 · [[2026-12-08#Trump hrozí stažením vojáků a zastavením pomoci Ukrajině, pokud nastane shutdown|Trump hrozí při shutdownu zastavením pomoci Ukrajině]]
+- 2026-12-11 · [[2026-12-11#Summit EU o rozpočtu se kvůli Španělsku odkládá na leden|Jednání o půjčce Ukrajině se podle jednoho zdroje odkládá na leden]]
+- 2026-12-11 · [[2026-12-11#Putin slíbil dobýt do jara celou Doněckou oblast a posílit Kaliningrad|Putin slíbil dobýt do jara celé Doněcko]]
